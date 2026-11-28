@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.5.5",
+  "versionCode": 24,
+  "versionName": "0.5.6",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "8d91161759055b167b8d021e8e64a82bd678e139a5d9ccf4df298b42a1266032",
-  "notes": "Faster channel changing. New: Live rewind (Settings → Playback) keeps the channel you're watching for up to an hour, to pause, rewind and catch up to live. Profiles can open on a library and have a daily TV limit. Subtitle size, look and position. A quality limit for films and series. In the guide, ▶▶ jumps to tonight and What's on finds sport, films, kids and news. A screensaver when something's left paused."
+  "sha256": "3837a41c0e11f1df7652e1497fb23ddf1c614c9442aaf445882893b5e95fd0ec",
+  "notes": "Every stream for a title, in one list: your IPTV provider's copies now appear alongside the debrid and addon streams (each copy the provider has, such as 4K or another language, by its name there), and the provider's copy is found even when it's named differently. Each source shows its best few streams first, with Show more for the rest."
 }
