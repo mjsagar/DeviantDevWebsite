@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.4.8",
+  "versionCode": 21,
+  "versionName": "0.4.9",
   "apk": "https://deviantdev.co.uk/iptv-player/iptv-player.apk",
-  "sha256": "65d894c928fa7f0074bff88ccff4ec3b22da2bde83961c547b3af903aa602800",
-  "notes": "Reliability and setup fixes: programme reminders now fire reliably in the background, phone setup and backup restore handle non-English characters cleanly, scheduled recordings keep their early/late margins after a TV restart, and very large playlists and movie libraries import more smoothly."
+  "sha256": "9d1433c1bdef169b1d9e3ed740fcbbbe98a852f7438ae325d7ea55ed26c1650e",
+  "notes": "Steadier live TV: channels play as MPEG-TS by default and come straight back when the provider drops them. New: Libraries, voice search, a Tonight button and What's on filters in the guide, subtitle size and style, a quality limit for films, English audio when available, a Size setting, and daily TV limits for profiles."
 }
