@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.5.4",
+  "versionCode": 23,
+  "versionName": "0.5.5",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "2a4b16963abe3329aa008584c841db5c52cad40d1eaf1658c3ba937376b1c0ff",
-  "notes": "Live TV reconnects better: channels from Xtream logins now play as MPEG-TS by default (change it in Settings → Playback → Live stream format), a stream your provider closes comes straight back, and after a drop it keeps trying every couple of seconds until the provider lets go of the old connection. Films and series from addons: the stream you choose is the one that keeps playing, even when its link has to be refreshed, and the player shows where it comes from (the addon and debrid service, with more under Info). The stream list marks each debrid service and streams that aren't cached yet."
+  "sha256": "8d91161759055b167b8d021e8e64a82bd678e139a5d9ccf4df298b42a1266032",
+  "notes": "Faster channel changing. New: Live rewind (Settings → Playback) keeps the channel you're watching for up to an hour, to pause, rewind and catch up to live. Profiles can open on a library and have a daily TV limit. Subtitle size, look and position. A quality limit for films and series. In the guide, ▶▶ jumps to tonight and What's on finds sport, films, kids and news. A screensaver when something's left paused."
 }
