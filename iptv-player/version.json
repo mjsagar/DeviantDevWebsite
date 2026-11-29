@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.4.9",
+  "versionCode": 22,
+  "versionName": "0.4.10",
   "apk": "https://deviantdev.co.uk/iptv-player/iptv-player.apk",
-  "sha256": "9d1433c1bdef169b1d9e3ed740fcbbbe98a852f7438ae325d7ea55ed26c1650e",
-  "notes": "Steadier live TV: channels play as MPEG-TS by default and come straight back when the provider drops them. New: Libraries, voice search, a Tonight button and What's on filters in the guide, subtitle size and style, a quality limit for films, English audio when available, a Size setting, and daily TV limits for profiles."
+  "sha256": "ad20df3daea97e08adfcfd1df3851dbaf213bea6c4825ebafa2bb25b90283b84",
+  "notes": "Faster channel changing. Leaving the app now lets go of your provider's connection, so another app or TV can use your IPTV account meanwhile; the channel starts again at live when you come back (a film carries on paused where you left it). If your provider can't be reached, the message now says another app or TV may be using your account."
 }

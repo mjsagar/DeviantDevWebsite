@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.5.6",
+  "versionCode": 25,
+  "versionName": "0.5.7",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "3837a41c0e11f1df7652e1497fb23ddf1c614c9442aaf445882893b5e95fd0ec",
-  "notes": "Every stream for a title, in one list: your IPTV provider's copies now appear alongside the debrid and addon streams (each copy the provider has, such as 4K or another language, by its name there), and the provider's copy is found even when it's named differently. Each source shows its best few streams first, with Show more for the rest."
+  "sha256": "cc193a59bcdc060b38fab31fab44bba95bd24087de25747ed32e330fe71658a9",
+  "notes": "Fixes a channel or film blocking your IPTV account while the app sits in the background: leaving the app now lets go of the provider's connection, so another app or TV can use it, and the channel starts again at live when you come back (a film carries on paused where you left it). If your provider can't be reached, the message now says another app or TV may be using your account."
 }
