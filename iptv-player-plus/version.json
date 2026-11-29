@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.5.7",
+  "versionCode": 26,
+  "versionName": "0.5.8",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "cc193a59bcdc060b38fab31fab44bba95bd24087de25747ed32e330fe71658a9",
-  "notes": "Fixes a channel or film blocking your IPTV account while the app sits in the background: leaving the app now lets go of the provider's connection, so another app or TV can use it, and the channel starts again at live when you come back (a film carries on paused where you left it). If your provider can't be reached, the message now says another app or TV may be using your account."
+  "sha256": "798acf8049f7fe57aca41ad11e5895e150c9120d8d4300468c34cea09d9a4823",
+  "notes": "IPTV Player Plus can be your TV's home: in Settings → This TV, switch on the Home button and the remote's Home button (and the TV starting up) open IPTV Player Plus instead of Android's home screen. Android's settings, its home screen and your other apps are a button away there; on a kids' profile they need the PIN."
 }
