@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.10",
+  "versionCode": 23,
+  "versionName": "0.4.11",
   "apk": "https://deviantdev.co.uk/iptv-player/iptv-player.apk",
-  "sha256": "ad20df3daea97e08adfcfd1df3851dbaf213bea6c4825ebafa2bb25b90283b84",
-  "notes": "Faster channel changing. Leaving the app now lets go of your provider's connection, so another app or TV can use your IPTV account meanwhile; the channel starts again at live when you come back (a film carries on paused where you left it). If your provider can't be reached, the message now says another app or TV may be using your account."
+  "sha256": "4f200a5433af8c32a9431651c4d0ebbd4804cccfe1242ae216367b85001810b0",
+  "notes": "Leaving the app no longer drops your channel straight away: it pauses and keeps its connection for 2 minutes (change it in Settings → Playback → Keep the stream when you leave the app), so coming back carries on even when a new connection would be refused. When your broadband provider blocks the server (UK providers do during live sport), the app now says so plainly, and no longer suggests hiding the channel. A VPN turned away by your IPTV provider is explained too."
 }

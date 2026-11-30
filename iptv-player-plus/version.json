@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.5.8",
+  "versionCode": 27,
+  "versionName": "0.5.9",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "798acf8049f7fe57aca41ad11e5895e150c9120d8d4300468c34cea09d9a4823",
-  "notes": "IPTV Player Plus can be your TV's home: in Settings → This TV, switch on the Home button and the remote's Home button (and the TV starting up) open IPTV Player Plus instead of Android's home screen. Android's settings, its home screen and your other apps are a button away there; on a kids' profile they need the PIN."
+  "sha256": "acad9d431c85bbbab87c962ecf0a439a667edb43c936f02393a157d8e91c328a",
+  "notes": "Leaving the app no longer drops your channel straight away: it pauses and keeps its connection for 2 minutes (change it in Settings → Playback → Keep the stream when you leave the app), so coming back carries on even when a new connection would be refused. When your broadband provider blocks the server (UK providers do during live sport), the app now says so plainly, and no longer suggests hiding the channel. A VPN turned away by your IPTV provider is explained too."
 }
