@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.5.11",
+  "versionCode": 30,
+  "versionName": "0.5.12",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "dd138110d87b8e8a2f521dba892faaf30fed2a2a566feb1a45b443ea2f3b9864",
-  "notes": "New: Plus Remote. Your phone becomes the TV's remote: on the TV, Settings → This TV → Add a phone, scan the code and check the numbers match. Then search by typing or speaking, browse channels, films, series and libraries, and play them on the TV; switch audio and subtitles, record, start over, set reminders and a sleep timer, and add things to My list, favourites and libraries. Add it to your phone's home screen to open it like an app. It stays on your home Wi-Fi, each phone is linked once and can be removed on the TV at any time, and a phone can have its own profile. To use it while IPTV Player Plus is closed, turn on the Home button in Settings → This TV."
+  "sha256": "672c41649bc724051e27d5eefcfdc0d022707df18148ac9bdb252bdebd286ad6",
+  "notes": "Typing in Search with the TV's on-screen keyboard is quick again. With a big provider, each letter made the app work out the best matches among thousands of channels, films and series while the keyboard waited, so key presses lagged and could land on the wrong key; that work now happens in the background. Recent searches no longer fill up with half-typed words: a longer search replaces the shorter ones it grew from."
 }
