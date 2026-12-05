@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.5.9",
+  "versionCode": 28,
+  "versionName": "0.5.10",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "acad9d431c85bbbab87c962ecf0a439a667edb43c936f02393a157d8e91c328a",
-  "notes": "Leaving the app no longer drops your channel straight away: it pauses and keeps its connection for 2 minutes (change it in Settings → Playback → Keep the stream when you leave the app), so coming back carries on even when a new connection would be refused. When your broadband provider blocks the server (UK providers do during live sport), the app now says so plainly, and no longer suggests hiding the channel. A VPN turned away by your IPTV provider is explained too."
+  "sha256": "5547dc8a175c922629b4385cf2acc1dc6c037b3f7dc7dcd0b4da8ee292d2e832",
+  "notes": "Skip intro, recap and credits works more often: both skip-time databases are now asked and combined, so an episode gets every part either one knows, and a lookup that fails is tried again rather than given up on. The playback log says what was found for each episode, so a missing skip can be told apart from one nobody has recorded yet."
 }
