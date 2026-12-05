@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.5.12",
+  "versionCode": 31,
+  "versionName": "0.5.13",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "672c41649bc724051e27d5eefcfdc0d022707df18148ac9bdb252bdebd286ad6",
-  "notes": "Typing in Search with the TV's on-screen keyboard is quick again. With a big provider, each letter made the app work out the best matches among thousands of channels, films and series while the keyboard waited, so key presses lagged and could land on the wrong key; that work now happens in the background. Recent searches no longer fill up with half-typed words: a longer search replaces the shorter ones it grew from."
+  "sha256": "72dd906461569473ca4f29052d1a3288b29833d4cc2e28911307837bce73f636",
+  "notes": "Plus Remote fixes. The TV app no longer closes when a phone drops its connection to the TV (Safari on iPhone often does). On iPhone, Plus Remote added to the home screen now stays linked: if yours opens on the link steps, delete it from the home screen, open Plus Remote in Safari (it's still linked there), and add it to the home screen again."
 }
