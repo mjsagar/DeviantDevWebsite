@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.5.13",
+  "versionCode": 32,
+  "versionName": "0.5.14",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "72dd906461569473ca4f29052d1a3288b29833d4cc2e28911307837bce73f636",
-  "notes": "Plus Remote fixes. The TV app no longer closes when a phone drops its connection to the TV (Safari on iPhone often does). On iPhone, Plus Remote added to the home screen now stays linked: if yours opens on the link steps, delete it from the home screen, open Plus Remote in Safari (it's still linked there), and add it to the home screen again."
+  "sha256": "976ef330b891547d85c52f2b13bbfb01d2a3f9d6f1dd5bc29aeb09968f8527be",
+  "notes": "Choose a stream is a short list again: one of each release per addon, debrid copies that are ready to play (not ones that still need downloading), and a few of each picture quality, so a film shows around 20 streams rather than hundreds. Very big files (a 4K Remux is often 50 GB or more) start more reliably: Play prefers a smaller copy of the same picture, the player waits longer for debrid services and tries again before giving up, and if a file is still too slow it says so and suggests a smaller copy."
 }
