@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.5.14",
+  "versionCode": 33,
+  "versionName": "0.5.15",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "976ef330b891547d85c52f2b13bbfb01d2a3f9d6f1dd5bc29aeb09968f8527be",
-  "notes": "Choose a stream is a short list again: one of each release per addon, debrid copies that are ready to play (not ones that still need downloading), and a few of each picture quality, so a film shows around 20 streams rather than hundreds. Very big files (a 4K Remux is often 50 GB or more) start more reliably: Play prefers a smaller copy of the same picture, the player waits longer for debrid services and tries again before giving up, and if a file is still too slow it says so and suggests a smaller copy."
+  "sha256": "c3b6a151943dac91975e5979526b37fe08ec8ffadb3e98af1b8c504f2c6f628d",
+  "notes": "New: fix guide matches with AI. On a computer, open Settings from a computer (Settings → Phone remote & backup on the TV shows the address), go to TV guide → Fix guide matches with AI and paste a Gemini API key from aistudio.google.com/apikey. Gemini looks at the channels with no guide listings and picks the guide channel that's really the same one, or none; you check the suggestions and save the ones you want. The key stays in your browser and is never sent to the TV; channel and guide names are sent to Google."
 }
