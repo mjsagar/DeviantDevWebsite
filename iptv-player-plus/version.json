@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.5.18",
+  "versionCode": 37,
+  "versionName": "0.5.19",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "5250532e5b9e6cff14b70bd0cd6dca86680c3c6636a5024631837c037e3a3adf",
-  "notes": "A TV guide that fails to download is tried again after 30 minutes instead of waiting until the next day. Settings → TV guide now shows how many of your channels have listings, and how many were matched automatically, by AI or by hand, so you can see what's still missing. Only channels you haven't hidden are matched to the guide, which makes updates quicker; showing a group again brings its guide in by itself."
+  "sha256": "83132dba19f40e1adc72edb8965a558c3058c7d507c110793591e1bc4163efde",
+  "notes": "Watch here: a phone linked through Plus Remote can now watch the live channel the TV is playing, using the TV's own connection to your provider, so it doesn't use up another one. It follows the TV when the channel changes. Missing UK guides can now be filled from Sky's own guide: add \"Sky · UK (fills gaps)\" in Settings → TV guide, or on the computer settings page. Guide matching also knows the other names channels go by (\"BBC1\" for BBC One, \"Dave\" for U&Dave), so more channels find their listings without any help."
 }
