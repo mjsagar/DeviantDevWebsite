@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.5.17",
+  "versionCode": 36,
+  "versionName": "0.5.18",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "0e6986c5850c5f5503c729b7cc51d91bceca69f1361c5f577ee478266756b53c",
-  "notes": "TV guides that failed to download (\"EOFException\") now come through: the guide is downloaded in one go before it's read, a download the server cuts short is tried again, and if it still stops early the listings that arrived are kept. Plus Remote: link a phone by typing the six-digit code shown on the TV's Add a phone screen, which works in the iPhone home-screen app too (delete the old icon, add it again, then type the code). Phones stay linked through updates; the Phones section shows the TV's address, which is worth reserving in your router so phones keep working."
+  "sha256": "5250532e5b9e6cff14b70bd0cd6dca86680c3c6636a5024631837c037e3a3adf",
+  "notes": "A TV guide that fails to download is tried again after 30 minutes instead of waiting until the next day. Settings → TV guide now shows how many of your channels have listings, and how many were matched automatically, by AI or by hand, so you can see what's still missing. Only channels you haven't hidden are matched to the guide, which makes updates quicker; showing a group again brings its guide in by itself."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.11",
+  "versionCode": 24,
+  "versionName": "0.4.12",
   "apk": "https://deviantdev.co.uk/iptv-player/iptv-player.apk",
-  "sha256": "4f200a5433af8c32a9431651c4d0ebbd4804cccfe1242ae216367b85001810b0",
-  "notes": "Leaving the app no longer drops your channel straight away: it pauses and keeps its connection for 2 minutes (change it in Settings → Playback → Keep the stream when you leave the app), so coming back carries on even when a new connection would be refused. When your broadband provider blocks the server (UK providers do during live sport), the app now says so plainly, and no longer suggests hiding the channel. A VPN turned away by your IPTV provider is explained too."
+  "sha256": "cd976a17b08310ddd588b7cac6265f6d91be340a0614f2080ae0a13aa04b47bb",
+  "notes": "TV guides that failed to download (\"EOFException\") now come through: the guide is downloaded in one go before it's read, a download cut short is tried again, and if it still stops early the listings that arrived are kept. A failed guide is retried after 30 minutes, and Settings → TV guide shows how many of your channels have listings. Only channels you haven't hidden are matched to the guide. Searching with the on-screen keyboard no longer lags on big providers, and the phone setup page no longer closes the app when a connection drops."
 }
