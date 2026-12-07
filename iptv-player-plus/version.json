@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.5.16",
+  "versionCode": 35,
+  "versionName": "0.5.17",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "f2ffc25b7df3c921c6d15b309003808acaae54ac254b9263806cda00ac9562fa",
-  "notes": "Smarter guide matching: channels whose names aren't quite the same as the guide's (\"BBC 1 Scotland HD\" and \"BBC One Scotland\") are matched by themselves, while different numbers and +1 channels are kept apart; the guide's group list has Auto-match listings. Live TV explains when a recording is using your plan's only connection, or your provider says every connection is in use. A channel that won't start tries the other stream format by itself. Faster search on big providers. New settings: Animations (off for slower TV boxes) and DNS (Cloudflare, Google or Quad9). Also: frosted glass on Android 11 TVs, cast photos on film and series pages, the time and date in the menu, and remote hints for holding OK."
+  "sha256": "0e6986c5850c5f5503c729b7cc51d91bceca69f1361c5f577ee478266756b53c",
+  "notes": "TV guides that failed to download (\"EOFException\") now come through: the guide is downloaded in one go before it's read, a download the server cuts short is tried again, and if it still stops early the listings that arrived are kept. Plus Remote: link a phone by typing the six-digit code shown on the TV's Add a phone screen, which works in the iPhone home-screen app too (delete the old icon, add it again, then type the code). Phones stay linked through updates; the Phones section shows the TV's address, which is worth reserving in your router so phones keep working."
 }
