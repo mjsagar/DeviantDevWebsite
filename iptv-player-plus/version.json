@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.5.15",
+  "versionCode": 34,
+  "versionName": "0.5.16",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "c3b6a151943dac91975e5979526b37fe08ec8ffadb3e98af1b8c504f2c6f628d",
-  "notes": "New: fix guide matches with AI. On a computer, open Settings from a computer (Settings → Phone remote & backup on the TV shows the address), go to TV guide → Fix guide matches with AI and paste a Gemini API key from aistudio.google.com/apikey. Gemini looks at the channels with no guide listings and picks the guide channel that's really the same one, or none; you check the suggestions and save the ones you want. The key stays in your browser and is never sent to the TV; channel and guide names are sent to Google."
+  "sha256": "f2ffc25b7df3c921c6d15b309003808acaae54ac254b9263806cda00ac9562fa",
+  "notes": "Smarter guide matching: channels whose names aren't quite the same as the guide's (\"BBC 1 Scotland HD\" and \"BBC One Scotland\") are matched by themselves, while different numbers and +1 channels are kept apart; the guide's group list has Auto-match listings. Live TV explains when a recording is using your plan's only connection, or your provider says every connection is in use. A channel that won't start tries the other stream format by itself. Faster search on big providers. New settings: Animations (off for slower TV boxes) and DNS (Cloudflare, Google or Quad9). Also: frosted glass on Android 11 TVs, cast photos on film and series pages, the time and date in the menu, and remote hints for holding OK."
 }
