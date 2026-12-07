@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.5.19",
+  "versionCode": 38,
+  "versionName": "0.5.20",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "83132dba19f40e1adc72edb8965a558c3058c7d507c110793591e1bc4163efde",
-  "notes": "Watch here: a phone linked through Plus Remote can now watch the live channel the TV is playing, using the TV's own connection to your provider, so it doesn't use up another one. It follows the TV when the channel changes. Missing UK guides can now be filled from Sky's own guide: add \"Sky · UK (fills gaps)\" in Settings → TV guide, or on the computer settings page. Guide matching also knows the other names channels go by (\"BBC1\" for BBC One, \"Dave\" for U&Dave), so more channels find their listings without any help."
+  "sha256": "961f30f348e2956b9d6eff1d05d212e37f27f6b5a10a8c15e654e550535aa127",
+  "notes": "New Sport page (in the side menu): fixtures and live scores from yesterday to a week ahead, for UK and European football, rugby, F1, tennis, golf, UFC and the US leagues. Each game shows the channel in your TV guide that's showing it, with Watch, Remind me and Record. Follow your teams and sports (★ Teams & sports you follow, or from any game): your teams' next games come first, across every competition they play in, then the sports you follow."
 }
