@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.5.22",
+  "versionCode": 41,
+  "versionName": "0.5.23",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "310421d9ed24cba94ef1f53ee60dd1bc99efe676cd08a6aaba7112a3d49e077b",
-  "notes": "Back keeps your place: coming back from a film or series lands on the card you opened, even on big lists. Pressing OK twice no longer opens a page twice. Back inside a Settings group closes it, and Back on the side menu goes to Home before leaving the app."
+  "sha256": "4b55b51b0f61a86e04d754d409417c016e23c9f1f278e07517bfe9ad265b1231",
+  "notes": "Your IPTV provider's films and episodes now get Skip intro, Skip recap and Skip credits, and Trakt, just like addon streams. Titles are matched by name, using your addons' search when there's no TMDB key."
 }
