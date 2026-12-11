@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.5.20",
+  "versionCode": 39,
+  "versionName": "0.5.21",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "961f30f348e2956b9d6eff1d05d212e37f27f6b5a10a8c15e654e550535aa127",
-  "notes": "New Sport page (in the side menu): fixtures and live scores from yesterday to a week ahead, for UK and European football, rugby, F1, tennis, golf, UFC and the US leagues. Each game shows the channel in your TV guide that's showing it, with Watch, Remind me and Record. Follow your teams and sports (★ Teams & sports you follow, or from any game): your teams' next games come first, across every competition they play in, then the sports you follow."
+  "sha256": "5146fc34d62ba368a2b899e48f9aa962c1d031ef6501575c7372f6d74c0c7658",
+  "notes": "New light look (Settings → Appearance): a brighter, Apple TV-style theme; films and live TV stay dark. Your subscription's end date now shows in Settings, with a warning on Home in its last week. Set up by pasting your provider's whole welcome message: the app finds the server, username and password in it. Sport: no stray dot after golf and other tournament names."
 }
