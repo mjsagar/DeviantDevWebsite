@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.5.24",
+  "versionCode": 43,
+  "versionName": "0.5.25",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "516cac72a006f2162b05a459ede3bd662d8a028346165ac58ee28879ec66a2f2",
-  "notes": "A cleaner, more consistent TV look. Focus is easy to see everywhere (also in the light look), Back always closes what's on top first, and removing a source, addon, profile or recording now asks first. Settings has a new two-pane layout, the guide can jump to other days, Live TV's catch-up has its own list, and film and series pages share one layout. Offline is shown as offline, with Try again."
+  "sha256": "97a1d242d3a3412175ccc93fb259d5532f1683afaba16715bbfda5c3bc903608",
+  "notes": "Side menu fixes: Right takes you back into the page, and all ten pages fit with the clock in the corner. Series pages now have focus while they load, moving to Play when the episodes arrive."
 }
