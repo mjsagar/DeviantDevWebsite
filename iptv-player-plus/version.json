@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.5.21",
+  "versionCode": 40,
+  "versionName": "0.5.22",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "5146fc34d62ba368a2b899e48f9aa962c1d031ef6501575c7372f6d74c0c7658",
-  "notes": "New light look (Settings → Appearance): a brighter, Apple TV-style theme; films and live TV stay dark. Your subscription's end date now shows in Settings, with a warning on Home in its last week. Set up by pasting your provider's whole welcome message: the app finds the server, username and password in it. Sport: no stray dot after golf and other tournament names."
+  "sha256": "310421d9ed24cba94ef1f53ee60dd1bc99efe676cd08a6aaba7112a3d49e077b",
+  "notes": "Back keeps your place: coming back from a film or series lands on the card you opened, even on big lists. Pressing OK twice no longer opens a page twice. Back inside a Settings group closes it, and Back on the side menu goes to Home before leaving the app."
 }
