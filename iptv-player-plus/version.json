@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.5.23",
+  "versionCode": 42,
+  "versionName": "0.5.24",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "4b55b51b0f61a86e04d754d409417c016e23c9f1f278e07517bfe9ad265b1231",
-  "notes": "Your IPTV provider's films and episodes now get Skip intro, Skip recap and Skip credits, and Trakt, just like addon streams. Titles are matched by name, using your addons' search when there's no TMDB key."
+  "sha256": "516cac72a006f2162b05a459ede3bd662d8a028346165ac58ee28879ec66a2f2",
+  "notes": "A cleaner, more consistent TV look. Focus is easy to see everywhere (also in the light look), Back always closes what's on top first, and removing a source, addon, profile or recording now asks first. Settings has a new two-pane layout, the guide can jump to other days, Live TV's catch-up has its own list, and film and series pages share one layout. Offline is shown as offline, with Try again."
 }
