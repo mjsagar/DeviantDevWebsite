@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.5.25",
+  "versionCode": 44,
+  "versionName": "0.5.26",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "97a1d242d3a3412175ccc93fb259d5532f1683afaba16715bbfda5c3bc903608",
-  "notes": "Side menu fixes: Right takes you back into the page, and all ten pages fit with the clock in the corner. Series pages now have focus while they load, moving to Play when the episodes arrive."
+  "sha256": "5fedc1872d814472db00546d812181b025faa36e5f883c028966226cf93fe362",
+  "notes": "Fixes a crash on start on older Android TVs, including the NVIDIA Shield, when your provider reports when your subscription ends. Please update."
 }
