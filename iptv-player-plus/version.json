@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "0.5.28",
+  "versionCode": 47,
+  "versionName": "0.5.29",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "03fd6562f68221b66beb5e2e55bc7e2cb383a3ef7692e9aacfead90bcf646742",
-  "notes": "Resuming a film from Continue watching no longer freezes the app (\"isn't responding\") when an addon has hundreds of streams. Hold OK on a Continue watching tile to resume, go to the title to choose another stream, or remove it from the row."
+  "sha256": "3c8c5bcb5fde3df0cc3a20cb31b6c2cb280122503e7b6ea0669f9134b34488f3",
+  "notes": "Title pages now play their trailer with sound, and a Watch trailer button shows it full screen. Starting a 4K film frees memory first, so the Shield no longer closes the app. TV guide: +1 channels show their own listings."
 }
