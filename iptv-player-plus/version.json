@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "0.5.27",
+  "versionCode": 46,
+  "versionName": "0.5.28",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "d12e0edd3581d243349b0d0a9a30f2b11e9a58d200bc9984aa6396fa2ca46d98",
-  "notes": "Background trailers play again on older Android TVs, including the NVIDIA Shield. Long viewing sessions no longer run out of memory and drop you back to the TV's home screen."
+  "sha256": "03fd6562f68221b66beb5e2e55bc7e2cb383a3ef7692e9aacfead90bcf646742",
+  "notes": "Resuming a film from Continue watching no longer freezes the app (\"isn't responding\") when an addon has hundreds of streams. Hold OK on a Continue watching tile to resume, go to the title to choose another stream, or remove it from the row."
 }
