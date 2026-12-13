@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.5.26",
+  "versionCode": 45,
+  "versionName": "0.5.27",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "5fedc1872d814472db00546d812181b025faa36e5f883c028966226cf93fe362",
-  "notes": "Fixes a crash on start on older Android TVs, including the NVIDIA Shield, when your provider reports when your subscription ends. Please update."
+  "sha256": "d12e0edd3581d243349b0d0a9a30f2b11e9a58d200bc9984aa6396fa2ca46d98",
+  "notes": "Background trailers play again on older Android TVs, including the NVIDIA Shield. Long viewing sessions no longer run out of memory and drop you back to the TV's home screen."
 }
