@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bin Day — Bin Reminders That Nag Until the Bins Are Out</title>
+    <meta name="description" content="Bin Day shows which bins go out and when, in their real colours, for your council. Gentle reminders, a real alarm that keeps nagging until the bins are out, and Home Screen widgets.">
+    <meta property="og:title" content="Bin Day — Never Miss Bin Night Again">
+    <meta property="og:description" content="Your bins, your colours, your council. Reminders and an alarm that nags until the bins are out.">
+    <meta property="og:image" content="https://deviantdev.co.uk/assets/bin-day/01-home-bin-night.jpg">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="assets/bin-day/app-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+        .bin-accent { color: #34d399; }
+        .soon-badge {
+            display: inline-flex; align-items: center; gap: 0.6rem;
+            padding: 0.9rem 1.6rem; border-radius: 999px; font-weight: 700;
+            background: linear-gradient(135deg, #1f7a5c 0%, #29a078 100%);
+            color: #fff;
+        }
+        .faq { max-width: 860px; margin: 0 auto; display: grid; gap: 1rem; }
+        .faq details {
+            border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px;
+            padding: 1.1rem 1.4rem; background: rgba(255, 255, 255, 0.03);
+        }
+        .faq summary { cursor: pointer; font-weight: 700; }
+        .faq p { margin-top: 0.75rem; color: var(--text-muted, #a1a1aa); line-height: 1.6; }
+        .support-card {
+            max-width: 860px; margin: 2rem auto 0; padding: 1.5rem; border-radius: 18px;
+            border: 1px solid rgba(52, 211, 153, 0.35); background: rgba(41, 160, 120, 0.1);
+            display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: space-between;
+        }
+        .support-card a { color: #34d399; font-weight: 700; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="brand-wrapper" onclick="window.location.href='index.html'">
+                <img src="Dlogomin.png" alt="Deviant Dev Logo" class="logo">
+                <div class="brand-title">
+                    Deviant Dev
+                    <span class="brand-badge" style="background: rgba(52, 211, 153, 0.15); border-color: rgba(52, 211, 153, 0.35); color: #34d399;">IOS APP</span>
+                </div>
+            </div>
+
+            <div class="nav-links-wrapper">
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#products">Products</a></li>
+                    <li><a href="#support">Support</a></li>
+                    <li><a href="bin-day-privacy.html">Privacy</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="btn-github-nav">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer">
+        <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="#support">Support</a></li>
+            <li><a href="bin-day-privacy.html">Privacy</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Product Hero -->
+        <section class="product-hero" style="padding-top: 8rem;">
+            <div class="hero-content">
+                <img src="assets/bin-day/app-icon.png" alt="Bin Day app icon" class="app-icon-squircle">
+
+                <div class="pill-badge" style="background: rgba(52, 211, 153, 0.12); border-color: rgba(52, 211, 153, 0.3); color: #6ee7b7;">
+                    <span class="dot" style="background-color: #34d399;"></span>
+                    <span>Bin reminders for UK households</span>
+                </div>
+
+                <h1>Never miss bin night again.</h1>
+
+                <p>
+                    <strong>Bin Day</strong> shows which bins go out and when, in their real colours, straight from your council’s collection dates. Gentle reminders the night before, and an alarm that keeps nagging until you tell it the bins are out.
+                </p>
+
+                <div class="cta-buttons">
+                    <span class="soon-badge">
+                        <i class="fab fa-apple"></i>
+                        <span>Coming soon to the App Store</span>
+                    </span>
+                    <a href="#how-it-works" class="cta-button secondary">
+                        <span>See how it works</span>
+                    </a>
+                </div>
+
+                <div class="hero-device-wrapper">
+                    <img src="assets/bin-day/01-home-bin-night.jpg" alt="Bin Day showing tomorrow’s brown and grey bins on bin night" class="hero-phone-mockup screenshot-img" onclick="openModal('assets/bin-day/01-home-bin-night.jpg', 'Never miss bin night again')">
+                    <img src="assets/bin-day/03-widget.jpg" alt="Bin Day Home Screen widget" class="hero-widget-mockup screenshot-img" onclick="openModal('assets/bin-day/03-widget.jpg', 'Bin day at a glance')">
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem and solution -->
+        <section class="section-wrapper">
+            <div class="section-header">
+                <div class="pill-badge"><span>The problem and the fix</span></div>
+                <h2>Which bin is it this week?</h2>
+                <p>Fortnightly rotas, four colours and bank holiday changes. Bin Day remembers so you don’t have to.</p>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comparison-card frustration">
+                    <div>
+                        <span class="comparison-tag">The problem</span>
+                        <h3>The lorry’s been and gone</h3>
+                        <p>
+                            You hear the lorry at 7am and realise the grey bin is still by the back door. It’s now two weeks until the next collection, and the bin is already full.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="comparison-card solution">
+                    <div>
+                        <span class="comparison-tag">The fix</span>
+                        <h3>A nudge, then a nag</h3>
+                        <p>
+                            Bin Day reminds you the evening before. If you still haven’t put them out, it rings like an alarm, even on silent, until you tap “Bins are out” or snooze it.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <div class="pill-badge"><span>Features</span></div>
+                    <h2>Small app, big relief</h2>
+                    <p>Everything you need to get the right bins out on the right night.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon bin-accent"><i class="fas fa-palette"></i></div>
+                        <h3>Your bins, in their real colours</h3>
+                        <p>Collection dates come from your council’s own website, and each bin shows in the colour your council uses.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #f59e0b;"><i class="fas fa-bell"></i></div>
+                        <h3>Reminders per bin</h3>
+                        <p>Pick reminder times for each bin type, the day before or on the day. Add as many as you like.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #f87171;"><i class="fas fa-clock"></i></div>
+                        <h3>An alarm that nags</h3>
+                        <p>On iOS 26 it’s a real alarm that rings even on silent. Snooze it, or tap “Bins are out” to stop it for that collection.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #60a5fa;"><i class="fas fa-table-cells-large"></i></div>
+                        <h3>Widgets</h3>
+                        <p>Home Screen and Lock Screen widgets show the next collection, with an “I’ve put it out” button right on the widget.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="color: #c084fc;"><i class="fas fa-house-chimney"></i></div>
+                        <h3>More than one address</h3>
+                        <p>Add Mum’s house, a holiday let or the office, each with its own reminders.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon bin-accent"><i class="fas fa-lock"></i></div>
+                        <h3>No account, no ads</h3>
+                        <p>No sign-up and no tracking. Your addresses and reminders stay on your iPhone.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section id="how-it-works" class="section-wrapper">
+            <div class="section-header">
+                <div class="pill-badge"><span>Three steps</span></div>
+                <h2>How it works</h2>
+                <p>Set up once, then forget about it.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-badge">1</div>
+                    <h3>Add your address</h3>
+                    <p>Type your postcode and pick your home from the list. No reference numbers to hunt for.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-badge">2</div>
+                    <h3>Choose your reminders</h3>
+                    <p>Set times for each bin, and switch on the nagging alarm for the ones you always forget.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-badge">3</div>
+                    <h3>Tap when they’re out</h3>
+                    <p>One tap in the app, on the widget or on the alarm, and the reminders stop until next time.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="screenshots">
+            <div class="container">
+                <div class="section-header">
+                    <div class="pill-badge"><span>Screenshots</span></div>
+                    <h2>See it in action</h2>
+                    <p>Tap any screenshot to see it full size.</p>
+                </div>
+                <div class="screenshot-grid">
+                    <div class="screenshot-item" onclick="openModal('assets/bin-day/01-home-bin-night.jpg', 'Never miss bin night again')">
+                        <img src="assets/bin-day/01-home-bin-night.jpg" alt="Bin night: brown and grey bins go out tomorrow" class="screenshot-img" loading="lazy">
+                        <h4>Never miss bin night</h4>
+                        <p>Which bins, which night, in their real colours.</p>
+                    </div>
+                    <div class="screenshot-item" onclick="openModal('assets/bin-day/02-alarm.jpg', 'It nags until the bins are out')">
+                        <img src="assets/bin-day/02-alarm.jpg" alt="Bin Day alarm asking whether the bins are out" class="screenshot-img" loading="lazy">
+                        <h4>It nags until they’re out</h4>
+                        <p>A real alarm, even on silent, with snooze.</p>
+                    </div>
+                    <div class="screenshot-item" onclick="openModal('assets/bin-day/03-widget.jpg', 'Bin day at a glance')">
+                        <img src="assets/bin-day/03-widget.jpg" alt="Bin Day widget on the Home Screen" class="screenshot-img" loading="lazy">
+                        <h4>At a glance</h4>
+                        <p>Widgets with an “I’ve put it out” button.</p>
+                    </div>
+                    <div class="screenshot-item" onclick="openModal('assets/bin-day/04-bins-out.jpg', 'One tap and they’re out')">
+                        <img src="assets/bin-day/04-bins-out.jpg" alt="Bins are out confirmation" class="screenshot-img" loading="lazy">
+                        <h4>One tap and done</h4>
+                        <p>Your bins cheer and the nagging stops.</p>
+                    </div>
+                    <div class="screenshot-item" onclick="openModal('assets/bin-day/05-mums-daytime.jpg', 'Every address in one place')">
+                        <img src="assets/bin-day/05-mums-daytime.jpg" alt="A second address with its upcoming collections" class="screenshot-img" loading="lazy">
+                        <h4>Every address</h4>
+                        <p>Home, Mum’s, the holiday let.</p>
+                    </div>
+                    <div class="screenshot-item" onclick="openModal('assets/bin-day/06-reminders.jpg', 'Reminders your way')">
+                        <img src="assets/bin-day/06-reminders.jpg" alt="Reminder settings for each bin" class="screenshot-img" loading="lazy">
+                        <h4>Reminders your way</h4>
+                        <p>Different times for every bin.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specs -->
+        <section class="tech-specs">
+            <div class="container">
+                <div class="section-header">
+                    <div class="pill-badge"><span>Details</span></div>
+                    <h2>What you need</h2>
+                    <p>Built natively for iPhone with SwiftUI, AlarmKit and WidgetKit.</p>
+                </div>
+                <div class="tech-grid">
+                    <div class="tech-category">
+                        <h3>Device</h3>
+                        <ul>
+                            <li>iPhone with iOS 17 or later</li>
+                            <li>Real alarms on iOS 26 or later</li>
+                            <li>Repeat notifications on iOS 17 to 25</li>
+                            <li>Home and Lock Screen widgets</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Coverage</h3>
+                        <ul>
+                            <li>Hundreds of UK councils</li>
+                            <li>Dates from each council’s own website</li>
+                            <li>Bin colours checked council by council</li>
+                            <li>Some councils not yet supported</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Privacy</h3>
+                        <ul>
+                            <li>No account or sign-up</li>
+                            <li>No ads, no analytics, no tracking</li>
+                            <li>Addresses and reminders stay on your iPhone</li>
+                            <li><a href="bin-day-privacy.html" class="bin-accent">Read the privacy policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support -->
+        <section id="support" class="section-wrapper">
+            <div class="section-header">
+                <div class="pill-badge"><span>Support</span></div>
+                <h2>Help and questions</h2>
+                <p>Something not right? These answers cover most problems.</p>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>My council isn’t supported. What can I do?</summary>
+                    <p>Bin Day reads collection dates from each council’s website, and a few councils don’t have a site the app can read yet. Email us your council and postcode, and we’ll look at adding it.</p>
+                </details>
+                <details>
+                    <summary>My address isn’t in the list.</summary>
+                    <p>Newer homes are sometimes missing from the address data. Try a neighbour’s postcode on the same street, or use the link in the app to check your council’s website. Email us your postcode and we’ll look into it.</p>
+                </details>
+                <details>
+                    <summary>The dates or bin colours look wrong.</summary>
+                    <p>Dates come straight from your council and refresh regularly; pull down on the home screen to refresh now. If something still looks wrong, check your council’s website and let us know.</p>
+                </details>
+                <details>
+                    <summary>How do I stop the alarm?</summary>
+                    <p>Tap “Bins are out” or slide to stop when it rings, or tap “Stop today’s alarms” on the home screen. To turn nagging off completely, go to Settings, then Nagging.</p>
+                </details>
+                <details>
+                    <summary>I don’t get real alarms, only notifications.</summary>
+                    <p>Real alarms need iOS 26 or later and your permission. Open Bin Day, go to Reminders and tap “Allow alarms”. On older versions of iOS you’ll get a notification every few minutes instead.</p>
+                </details>
+            </div>
+
+            <div class="support-card">
+                <div>
+                    <strong>Still stuck?</strong>
+                    <div style="opacity: 0.8;">Email us and we’ll get back to you, usually within two working days.</div>
+                </div>
+                <a href="mailto:info@deviantdev.co.uk?subject=Bin%20Day%20support">info@deviantdev.co.uk</a>
+            </div>
+        </section>
+
+        <!-- Download banner -->
+        <section class="live-demo">
+            <div class="container">
+                <div class="demo-card" style="background: linear-gradient(135deg, rgba(31, 122, 92, 0.3) 0%, rgba(41, 160, 120, 0.15) 100%); border-color: rgba(52, 211, 153, 0.4);">
+                    <div class="demo-icon">
+                        <img src="assets/bin-day/app-icon.png" alt="Bin Day" style="width: 72px; height: 72px; border-radius: 18px;">
+                    </div>
+                    <div class="demo-content">
+                        <h3>Get the bins out on time</h3>
+                        <p>
+                            <strong>Bin Day</strong> is coming soon to the App Store for iPhone.
+                        </p>
+                        <span class="soon-badge">
+                            <i class="fab fa-apple"></i>
+                            <span>Coming soon to the App Store</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="brand-wrapper" onclick="window.location.href='index.html'">
+                    <img src="Dlogomin.png" alt="Deviant Dev Logo" class="logo">
+                    <div class="brand-title">Deviant Dev</div>
+                </div>
+                <p>
+                    Independent engineering studio building developer tools, AI applications, and native mobile software that challenge convention.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h5>Products</h5>
+                <ul>
+                    <li><a href="bin-day.html">Bin Day</a></li>
+                    <li><a href="my-washing-is-out.html">Clothing Line</a></li>
+                    <li><a href="swaggereditor.html">SwaggerEditor</a></li>
+                    <li><a href="techradar.html">Tech Radar</a></li>
+                    <li><a href="aimindmap.html">AI Mind Map</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>Bin Day</h5>
+                <ul>
+                    <li><a href="#support">Support</a></li>
+                    <li><a href="bin-day-privacy.html">Privacy policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>Connect</h5>
+                <ul>
+                    <li><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="mailto:info@deviantdev.co.uk">Contact Studio</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>&copy; 2026 Deviant Dev. All rights reserved.</div>
+            <div class="social-links">
+                <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:info@deviantdev.co.uk" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="image-modal" role="dialog" aria-modal="true" aria-label="Image Preview">
+        <button class="modal-close" aria-label="Close Preview">&times;</button>
+        <img class="modal-content" src="" alt="Screenshot Preview">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
