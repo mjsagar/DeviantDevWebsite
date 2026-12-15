@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.5.29",
+  "versionCode": 48,
+  "versionName": "0.5.30",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "3c8c5bcb5fde3df0cc3a20cb31b6c2cb280122503e7b6ea0669f9134b34488f3",
-  "notes": "Title pages now play their trailer with sound, and a Watch trailer button shows it full screen. Starting a 4K film frees memory first, so the Shield no longer closes the app. TV guide: +1 channels show their own listings."
+  "sha256": "6a427d3fdef8e2a21b51a378def1935345242b92262f481d03808a2713c9cd46",
+  "notes": "Trailers play their original English sound instead of YouTube's dubbed German. English releases are chosen before German-only ones, and films switch to the English soundtrack when the file only names it."
 }
