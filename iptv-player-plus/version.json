@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.5.31",
+  "versionCode": 50,
+  "versionName": "0.5.32",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "20a89f2c201072784618a1d374669207c876c3b2a76c530e557182dc206ef653",
-  "notes": "Settings \u2192 Playback \u2192 Playback log now says why Plus last closed: a crash, a freeze, or Android closing it to free memory, so problems can be looked into without a computer."
+  "sha256": "873ee7fcd9cc3d13cd17968f80a45ecc7bd53abd9bd0fcdeef0febba287f80cf",
+  "notes": "Forced subtitles now come on by themselves, so lines in another language are translated as on Netflix. When a film finishes, the player closes instead of leaving a black box in the corner."
 }
