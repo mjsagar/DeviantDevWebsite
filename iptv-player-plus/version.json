@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.5.30",
+  "versionCode": 49,
+  "versionName": "0.5.31",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "6a427d3fdef8e2a21b51a378def1935345242b92262f481d03808a2713c9cd46",
-  "notes": "Trailers play their original English sound instead of YouTube's dubbed German. English releases are chosen before German-only ones, and films switch to the English soundtrack when the file only names it."
+  "sha256": "20a89f2c201072784618a1d374669207c876c3b2a76c530e557182dc206ef653",
+  "notes": "Settings \u2192 Playback \u2192 Playback log now says why Plus last closed: a crash, a freeze, or Android closing it to free memory, so problems can be looked into without a computer."
 }
