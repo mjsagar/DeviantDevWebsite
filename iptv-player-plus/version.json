@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.5.32",
+  "versionCode": 51,
+  "versionName": "0.5.33",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "873ee7fcd9cc3d13cd17968f80a45ecc7bd53abd9bd0fcdeef0febba287f80cf",
-  "notes": "Forced subtitles now come on by themselves, so lines in another language are translated as on Netflix. When a film finishes, the player closes instead of leaving a black box in the corner."
+  "sha256": "032eecd9e91f98526f673d38c870b5dee16cb4bdb105db476d529768cacc4734",
+  "notes": "The TV guide keeps its listings while it updates and keeps channels matched, and matches far more channels by name: ITV regions, US stations by call sign, and more. Dividers, PPV slots and 24/7 loops no longer count as missing a guide."
 }
