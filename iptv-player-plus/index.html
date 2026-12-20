@@ -14,6 +14,14 @@
         .install-step { display: flex; gap: 1rem; align-items: flex-start; text-align: left; }
         .install-step .num { flex: 0 0 2.25rem; height: 2.25rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: linear-gradient(135deg, #7C5CFF, #FF4D8D); color: #fff; }
         .install-step code, .apk-meta code { word-break: break-all; padding: 0.1rem 0.4rem; border-radius: 6px; background: rgba(127, 127, 127, 0.15); }
+        .fire-os-6 { max-width: 760px; margin: 2.5rem auto 0; padding: 1.5rem 1.75rem; border-radius: 18px; text-align: left; background: rgba(127, 127, 127, 0.08); border: 1px solid rgba(127, 127, 127, 0.2); }
+        .fire-os-6 h3 { margin: 0 0 0.5rem; }
+        .fire-os-6 p { margin: 0 0 0.9rem; line-height: 1.6; }
+        .fire-os-6 code { word-break: break-all; padding: 0.1rem 0.4rem; border-radius: 6px; background: rgba(127, 127, 127, 0.15); }
+        .fire-os-6 .cta-button { display: inline-flex; margin-top: 0.25rem; }
+        .hero-alt { margin-top: 1rem; font-size: 0.95rem; opacity: 0.85; }
+        .hero-alt a, .spec-table small a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+        #fire-os-6 { scroll-margin-top: 100px; }
         .apk-meta { max-width: 760px; margin: 2rem auto 0; font-size: 0.9rem; opacity: 0.8; text-align: center; line-height: 1.7; }
         /* Screenshots */
         .shots { max-width: 1100px; margin: 0 auto; }
@@ -124,6 +132,7 @@
                         <i class="fas fa-arrow-down"></i>
                     </a>
                 </div>
+                <p class="hero-alt">Fire TV Stick 4K from 2018, or another Fire OS 6 device? <a href="#fire-os-6">Get the Fire OS 6 version</a>.</p>
             </div>
         </section>
 
@@ -321,7 +330,7 @@
                             <tr><th scope="col"></th><th scope="col">Minimum</th><th scope="col">Recommended</th></tr>
                         </thead>
                         <tbody>
-                            <tr><th scope="row">Android</th><td data-label="Minimum">8.0</td><td data-label="Recommended">10 or newer (Google TV, Fire OS 7 or newer)</td></tr>
+                            <tr><th scope="row">Android</th><td data-label="Minimum">8.0<small>7.1 with the <a href="#fire-os-6">Fire OS 6 version</a></small></td><td data-label="Recommended">10 or newer (Google TV, Fire OS 7 or newer)</td></tr>
                             <tr><th scope="row">Memory (RAM)</th><td data-label="Minimum">1.5 GB<small>1 GB should work, but the TV closes the app more often in the background</small></td><td data-label="Recommended">2 GB or more</td></tr>
                             <tr><th scope="row">Processor</th><td data-label="Minimum">Quad-core (Cortex-A53 class)</td><td data-label="Recommended">Quad-core Cortex-A55 or better, for the smoothest scrolling through posters</td></tr>
                             <tr><th scope="row">Storage</th><td data-label="Minimum">About 15 MB, plus up to 150 MB for cached artwork</td><td data-label="Recommended">Room for recordings: about 3 GB per hour at 1080p (a USB drive works)</td></tr>
@@ -339,7 +348,7 @@
                         <div class="feature-card">
                             <div class="feature-icon"><i class="fas fa-thumbs-up"></i></div>
                             <h3>Good</h3>
-                            <p>Chromecast with Google TV (HD), the original Fire TV Stick 4K and similar 1.5 GB devices. Everything works; long poster rows scroll a little less smoothly.</p>
+                            <p>Chromecast with Google TV (HD), the original Fire TV Stick 4K (2018, with the <a href="#fire-os-6">Fire OS 6 version</a>) and similar 1.5 GB devices. Everything works; long poster rows scroll a little less smoothly.</p>
                         </div>
                         <div class="feature-card">
                             <div class="feature-icon"><i class="fas fa-triangle-exclamation"></i></div>
@@ -385,9 +394,21 @@
                     </div>
                 </div>
 
+                <div class="fire-os-6" id="fire-os-6">
+                    <h3><i class="fab fa-amazon"></i> Fire TV Stick 4K (2018) and other Fire OS 6 devices</h3>
+                    <p>The first Fire TV Stick 4K, from 2018, stays on Fire OS 6 (Android 7.1), which can't install the main APK: it says "There was a problem parsing the package". Use this version instead. It's the same app, with the same features and updates.</p>
+                    <p>In Downloader, enter <code>https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk</code>, then choose Install. Updates come to you as usual.</p>
+                    <p>One difference: reminders and recordings may not show a notification on Fire OS 6. Reminders still appear in the app.</p>
+                    <a href="iptv-player-plus-fireos6.apk" class="cta-button secondary" download>
+                        <i class="fab fa-android"></i>
+                        <span>Download for Fire OS 6 (v0.5.33-fireos6, 7.1 MB)</span>
+                    </a>
+                </div>
+
                 <div class="apk-meta">
                     Version 0.5.33 · Android 8.0 or newer · Android TV / Google TV (works on phones and tablets too)<br>
                     SHA-256: <code>032eecd9e91f98526f673d38c870b5dee16cb4bdb105db476d529768cacc4734</code><br>
+                    Fire OS 6 version (Android 7.1) SHA-256: <code data-sha256-fireos6>0000000000000000000000000000000000000000000000000000000000000000</code><br>
                     Early preview build. IPTV Player Plus doesn't provide any channels, streams, addons or subscriptions. Skip times from IntroDB; trailers from YouTube.
                 </div>
             </div>
