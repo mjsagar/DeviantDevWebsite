@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "0.5.34",
+  "versionCode": 53,
+  "versionName": "0.5.35",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "34b3bbfb4d2ea9817a768863264e724add710f3f72c2fb70cb29f674eb00e2b5",
-  "notes": "Films, Series and Search: if your addons only find streams (like Torrentio) and none of them lists titles, Plus now offers to add Cinemeta, Stremio's free catalogue, with one press, so you can browse and search films and series and play them through your addons. New: a Fire OS 6 download for older Fire TV sticks on Android 7.1, such as the 1st-gen Fire TV Stick 4K.",
+  "sha256": "6240c6ec841b7f2cfd056c2e749e995d624c2a909a799e2fc6c1e572cb919106",
+  "notes": "Films with the same name (two called Vanished in 2025) no longer swap pictures, details or what Play finds: your provider's TMDB id is used when it checks out. Movies and Series banners drop provider tags from the title. Back on Movies or Series goes to the top first, then the menu. The menu's clock no longer sits on top of the Guide's clock, Sport or Settings.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "bed360a127c1dbec2c81ab51f4adee9fd77545163eb0dd66a5cc14d19f2e58dc"
+  "sha256FireOs6": "a0d43b5fef9e4bc4158f825d69458d7d529270f659b61b33069cbe8eaf2c7470"
 }
