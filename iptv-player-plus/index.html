@@ -38,6 +38,9 @@
         .lightbox.open { display: flex; }
         .lightbox img { max-width: min(1600px, 100%); max-height: 88vh; border-radius: 12px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }
         .lightbox p { position: absolute; bottom: 18px; left: 16px; right: 16px; text-align: center; color: #e2e8f0; font-size: 0.95rem; margin: 0; }
+        .not-provider { max-width: 760px; margin: 1.5rem auto 0; padding: 1rem 1.25rem; border-radius: 14px; border: 1px solid rgba(251, 191, 36, 0.45); background: rgba(251, 191, 36, 0.08); text-align: left; font-size: 0.95rem; line-height: 1.6; }
+        .not-provider strong { display: block; margin-bottom: 0.25rem; font-size: 1.02rem; }
+        .shots-note.not-provider-note { max-width: 760px; margin-left: auto; margin-right: auto; }
         /* System requirements */
         .spec-wrap { max-width: 900px; margin: 0 auto; }
         .spec-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; overflow: hidden; text-align: left; font-size: 0.95rem; }
@@ -132,6 +135,10 @@
                         <i class="fas fa-arrow-down"></i>
                     </a>
                 </div>
+                <div class="not-provider" role="note">
+                    <strong>IPTV Player Plus is a player, not an IPTV provider.</strong>
+                    It comes with no channels, films, series, subscriptions or addons, and Deviant Dev doesn't sell, host or recommend any. You add a playlist, provider or addons that you have the right to use, or the free-to-air channels from the iptv-org project.
+                </div>
                 <p class="hero-alt">Fire TV Stick 4K from 2018, or another Fire OS 6 device? <a href="#fire-os-6">Get the Fire OS 6 version</a>.</p>
             </div>
         </section>
@@ -192,6 +199,70 @@
                         </figure>
                     </div>
                     <p class="shots-note">Shown with the public-domain film His Girl Friday and the open Blender film Big Buck Bunny.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- On a real TV -->
+        <section id="on-a-tv" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <div class="pill-badge"><span>ON AN NVIDIA SHIELD</span></div>
+                    <h2>Every Screen, on a Real TV</h2>
+                    <p>Taken straight from an NVIDIA Shield TV at 1080p, as you'd see it with the remote. Select any picture to see it full size.</p>
+                </div>
+                <div class="shots">
+                    <figure class="shot shot-main" tabindex="0">
+                        <img src="screens/plus-guide.jpg" width="1600" height="900" alt="The TV guide: channels down the left, programmes across a timeline, and the chosen programme with its picture and description">
+                        <figcaption><strong>The TV guide.</strong> Programme pictures and descriptions, the channel previewing behind, and reminders and recordings a press away.</figcaption>
+                    </figure>
+                    <div class="shot-grid">
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-home-rows.jpg" width="1600" height="900" loading="lazy" alt="Home: Popular coming up, Starting soon and Films on now, from the channels in your TV guide">
+                            <figcaption><strong>Home</strong> ranks what's coming up on your channels, and shows what's starting soon and the films on now.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-side-menu.jpg" width="1600" height="900" loading="lazy" alt="The side menu: Home, Live TV, Guide, Sport, Movies, Series, Libraries, Recordings, Search and Settings">
+                            <figcaption><strong>One menu</strong> for Live TV, the guide, sport, films, series and search.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-guide-groups.jpg" width="1600" height="900" loading="lazy" alt="The guide's groups panel: jump to Now or Tonight, pick a day, and groups such as Sport, Films, Kids and News">
+                            <figcaption><strong>Groups and days.</strong> Jump to tonight or any day this week, or show just the films, sport or kids' channels on now.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-programme-options.jpg" width="1600" height="900" loading="lazy" alt="A programme's options: Watch channel, Remind me, Record, Record every episode, and favourite or hide the channel">
+                            <figcaption><strong>Remind, record, or record every episode</strong>, with the details from TMDB.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-sport.jpg" width="1600" height="900" loading="lazy" alt="The Sport page: your teams' next games and today's Premier League results">
+                            <figcaption><strong>Sport</strong> with your teams first and today's scores.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-movies.jpg" width="1600" height="900" loading="lazy" alt="Movies: a featured film with Watch and More info, and Continue watching below">
+                            <figcaption><strong>Movies</strong> with a featured title and Continue watching.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-series.jpg" width="1600" height="900" loading="lazy" alt="Series: a featured series with Episodes and More info, and Continue watching with the time left">
+                            <figcaption><strong>Series</strong> pick up at the next episode.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-search.jpg" width="1600" height="900" loading="lazy" alt="Search for dune: suggestions, the times Dune is on TV this week, and matching films">
+                            <figcaption><strong>One search</strong> for channels, programmes on TV this week, films and series.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-settings-guide.jpg" width="1600" height="900" loading="lazy" alt="TV guide settings: how many channels have listings, and each guide source with its matches">
+                            <figcaption><strong>Guide matching</strong> shows how many channels have listings and where they came from.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-settings-playback.jpg" width="1600" height="900" loading="lazy" alt="Playback settings: live stream format, and how long to keep the stream when you leave the app">
+                            <figcaption><strong>Playback settings</strong> explained in plain words.</figcaption>
+                        </figure>
+                        <figure class="shot" tabindex="0">
+                            <img src="screens/plus-settings-appearance.jpg" width="1600" height="900" loading="lazy" alt="Home and appearance settings: Glass or Classic style, dark or light, animations on or off">
+                            <figcaption><strong>Your look:</strong> Glass or Classic, dark or light, animations on or off.</figcaption>
+                        </figure>
+                    </div>
+                    <p class="shots-note not-provider-note">IPTV Player Plus is a player only and supplies none of the channels, programmes, films or artwork shown. They come from the playlist, guides and addons set up on this TV; titles, logos and pictures belong to their owners.</p>
                 </div>
             </div>
         </section>
