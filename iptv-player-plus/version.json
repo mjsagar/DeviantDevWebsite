@@ -1,9 +1,9 @@
 {
-  "versionCode": 59,
-  "versionName": "0.6.1",
+  "versionCode": 60,
+  "versionName": "0.6.2",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "71594d1a23a374fcec4dbdbe67e903c038bacb1a8e858e2be820542da6c1a2b5",
-  "notes": "The laptop setup wizard can now create your AIOStreams for you from a ready-made setup, and lets you pick and order your Home shelves from ready-made groups.",
+  "sha256": "4ac341d44ef5204ae7a9b73be74a72c5f252f8c81e4a9649e913673dc71a25fb",
+  "notes": "Trailers no longer keep stopping and starting: they now load at full speed from YouTube.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "26c2a4fdee660f63154bafe35cd5581e04b77e58bbeb812f973cb1aab88933f9"
+  "sha256FireOs6": "1e0328607d3be632639df195d7f0f75ec3080bfb538afd055685ee06373f5b88"
 }
