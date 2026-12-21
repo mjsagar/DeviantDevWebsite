@@ -1,9 +1,9 @@
 {
-  "versionCode": 60,
-  "versionName": "0.6.2",
+  "versionCode": 61,
+  "versionName": "0.6.3",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "4ac341d44ef5204ae7a9b73be74a72c5f252f8c81e4a9649e913673dc71a25fb",
-  "notes": "Trailers no longer keep stopping and starting: they now load at full speed from YouTube.",
+  "sha256": "d57f1e29807cc4a55a03efaaf018d9f309564b399077a1bffe51bc293fa60351",
+  "notes": "Channel cards look much better, with sharp, full-size logos found online and a styled card for channels without one. Faster start-up, Home, guide and large playlists.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "1e0328607d3be632639df195d7f0f75ec3080bfb538afd055685ee06373f5b88"
+  "sha256FireOs6": "b5d70e9ab4e0cd59ff2e8fb6711325e6678c2ac1383035efe78ca78198fd9160"
 }
