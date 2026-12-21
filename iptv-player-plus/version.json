@@ -1,9 +1,9 @@
 {
-  "versionCode": 58,
-  "versionName": "0.6.0",
+  "versionCode": 59,
+  "versionName": "0.6.1",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "001a4b49a5f0588adb4e1a46f2d9db3f63d64baf99775ad56f52939941f0ede5",
-  "notes": "Per-profile watch history so each person's Home learns separately, faster background guide updates, playback recovery after pausing in the background, and stronger Plus Remote security and streaming.",
+  "sha256": "71594d1a23a374fcec4dbdbe67e903c038bacb1a8e858e2be820542da6c1a2b5",
+  "notes": "The laptop setup wizard can now create your AIOStreams for you from a ready-made setup, and lets you pick and order your Home shelves from ready-made groups.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "83dc9272b74b217f4d80e2349f869f47c5f69745be518e1245376ce86a152246"
+  "sha256FireOs6": "26c2a4fdee660f63154bafe35cd5581e04b77e58bbeb812f973cb1aab88933f9"
 }
