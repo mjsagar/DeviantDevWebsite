@@ -1,0 +1,660 @@
+{
+    "version": 1,
+    "revision": "2026-12-21",
+    "about": "Presets for the IPTV Player Plus laptop setup wizard (Settings → Addons → Set up on a laptop). The TV downloads the newest copy from deviantdev.co.uk/iptv-player-plus/setup-presets.json and falls back to the copy built into the app. presets: AIOStreams configurations (the wizard adds the chosen debrid service and its key). catalogs and catalogGroups: AIOMetadata shelves and ready-made picks of them, in order.",
+    "instances": [
+        {
+            "name": "ElfHosted",
+            "url": "https://aiostreams.elfhosted.com"
+        },
+        {
+            "name": "ForTheWeak (community)",
+            "url": "https://aiostreams.fortheweak.cloud"
+        },
+        {
+            "name": "Midnight (community)",
+            "url": "https://aiostreamsfortheweebsstable.midnightignite.me"
+        }
+    ],
+    "services": [
+        {
+            "id": "realdebrid",
+            "name": "Real-Debrid",
+            "keyPage": "https://real-debrid.com/apitoken"
+        },
+        {
+            "id": "alldebrid",
+            "name": "AllDebrid",
+            "keyPage": "https://alldebrid.com/apikeys/"
+        },
+        {
+            "id": "premiumize",
+            "name": "Premiumize",
+            "keyPage": "https://www.premiumize.me/account"
+        },
+        {
+            "id": "torbox",
+            "name": "TorBox",
+            "keyPage": "https://torbox.app/settings"
+        },
+        {
+            "id": "debridlink",
+            "name": "Debrid-Link",
+            "keyPage": "https://debrid-link.com/webapp/apikey"
+        }
+    ],
+    "presets": [
+        {
+            "id": "best",
+            "name": "Best quality",
+            "description": "4K first when your service has it cached, then 1080p. Leaves out cinema recordings. For the Shield and other strong TV boxes.",
+            "config": {
+                "addonName": "IPTV Player Plus streams",
+                "formatter": {
+                    "id": "gdrive"
+                },
+                "presets": [
+                    {
+                        "type": "comet",
+                        "instanceId": "cmt",
+                        "enabled": true,
+                        "options": {
+                            "name": "Comet",
+                            "timeout": 15000,
+                            "resources": [
+                                "stream"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "mediafusion",
+                        "instanceId": "mfn",
+                        "enabled": true,
+                        "options": {
+                            "name": "MediaFusion",
+                            "timeout": 15000,
+                            "resources": [
+                                "stream"
+                            ]
+                        }
+                    }
+                ],
+                "excludedQualities": [
+                    "CAM",
+                    "TS",
+                    "TC",
+                    "SCR"
+                ],
+                "preferredResolutions": [
+                    "2160p",
+                    "1080p",
+                    "720p"
+                ],
+                "sortCriteria": {
+                    "global": [
+                        {
+                            "key": "cached",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "language",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "resolution",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "quality",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "size",
+                            "direction": "desc"
+                        }
+                    ]
+                },
+                "preferredLanguages": [
+                    "English"
+                ]
+            }
+        },
+        {
+            "id": "balanced",
+            "name": "Balanced (1080p first)",
+            "description": "1080p first, then 4K and 720p. Quick to start on most connections.",
+            "config": {
+                "addonName": "IPTV Player Plus streams",
+                "formatter": {
+                    "id": "gdrive"
+                },
+                "presets": [
+                    {
+                        "type": "comet",
+                        "instanceId": "cmt",
+                        "enabled": true,
+                        "options": {
+                            "name": "Comet",
+                            "timeout": 15000,
+                            "resources": [
+                                "stream"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "mediafusion",
+                        "instanceId": "mfn",
+                        "enabled": true,
+                        "options": {
+                            "name": "MediaFusion",
+                            "timeout": 15000,
+                            "resources": [
+                                "stream"
+                            ]
+                        }
+                    }
+                ],
+                "excludedQualities": [
+                    "CAM",
+                    "TS",
+                    "TC",
+                    "SCR"
+                ],
+                "preferredResolutions": [
+                    "1080p",
+                    "2160p",
+                    "720p"
+                ],
+                "sortCriteria": {
+                    "global": [
+                        {
+                            "key": "cached",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "language",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "resolution",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "quality",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "seeders",
+                            "direction": "desc"
+                        }
+                    ]
+                },
+                "preferredLanguages": [
+                    "English"
+                ]
+            }
+        },
+        {
+            "id": "light",
+            "name": "Fire TV and smaller boxes",
+            "description": "No 4K and no full Blu-ray copies (very large files), so streams start fast on a Fire TV Stick or a slower connection.",
+            "config": {
+                "addonName": "IPTV Player Plus streams",
+                "formatter": {
+                    "id": "gdrive"
+                },
+                "presets": [
+                    {
+                        "type": "comet",
+                        "instanceId": "cmt",
+                        "enabled": true,
+                        "options": {
+                            "name": "Comet",
+                            "timeout": 15000,
+                            "resources": [
+                                "stream"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "mediafusion",
+                        "instanceId": "mfn",
+                        "enabled": true,
+                        "options": {
+                            "name": "MediaFusion",
+                            "timeout": 15000,
+                            "resources": [
+                                "stream"
+                            ]
+                        }
+                    }
+                ],
+                "excludedResolutions": [
+                    "2160p",
+                    "1440p"
+                ],
+                "excludedQualities": [
+                    "BluRay REMUX",
+                    "DVD REMUX",
+                    "CAM",
+                    "TS",
+                    "TC",
+                    "SCR"
+                ],
+                "preferredResolutions": [
+                    "1080p",
+                    "720p"
+                ],
+                "sortCriteria": {
+                    "global": [
+                        {
+                            "key": "cached",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "language",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "resolution",
+                            "direction": "desc"
+                        },
+                        {
+                            "key": "quality",
+                            "direction": "desc"
+                        }
+                    ]
+                },
+                "preferredLanguages": [
+                    "English"
+                ]
+            }
+        }
+    ],
+    "catalogs": [
+        {
+            "key": "tmdb.top/movie",
+            "id": "tmdb.top",
+            "type": "movie",
+            "name": "Popular · Films",
+            "source": "tmdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tmdb.top/series",
+            "id": "tmdb.top",
+            "type": "series",
+            "name": "Popular · Series",
+            "source": "tmdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tmdb.trending/movie",
+            "id": "tmdb.trending",
+            "type": "movie",
+            "name": "Trending · Films",
+            "source": "tmdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tmdb.trending/series",
+            "id": "tmdb.trending",
+            "type": "series",
+            "name": "Trending · Series",
+            "source": "tmdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tmdb.top_rated/movie",
+            "id": "tmdb.top_rated",
+            "type": "movie",
+            "name": "Top rated · Films",
+            "source": "tmdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tmdb.top_rated/series",
+            "id": "tmdb.top_rated",
+            "type": "series",
+            "name": "Top rated · Series",
+            "source": "tmdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tmdb.airing_today/series",
+            "id": "tmdb.airing_today",
+            "type": "series",
+            "name": "Airing today · Series",
+            "source": "tmdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tvdb.trending/movie",
+            "id": "tvdb.trending",
+            "type": "movie",
+            "name": "Trending on TVDB · Films",
+            "source": "tvdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tvdb.trending/series",
+            "id": "tvdb.trending",
+            "type": "series",
+            "name": "Trending on TVDB · Series",
+            "source": "tvdb",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tvmaze.schedule/series",
+            "id": "tvmaze.schedule",
+            "type": "series",
+            "name": "Today's TV schedule · Series",
+            "source": "tvmaze",
+            "group": "Popular and trending"
+        },
+        {
+            "key": "tvdb.genres/movie",
+            "id": "tvdb.genres",
+            "type": "movie",
+            "name": "Browse by genre · Films",
+            "source": "tvdb",
+            "group": "Browse"
+        },
+        {
+            "key": "tvdb.genres/series",
+            "id": "tvdb.genres",
+            "type": "series",
+            "name": "Browse by genre · Series",
+            "source": "tvdb",
+            "group": "Browse"
+        },
+        {
+            "key": "tmdb.year/movie",
+            "id": "tmdb.year",
+            "type": "movie",
+            "name": "Browse by year · Films",
+            "source": "tmdb",
+            "group": "Browse"
+        },
+        {
+            "key": "tmdb.year/series",
+            "id": "tmdb.year",
+            "type": "series",
+            "name": "Browse by year · Series",
+            "source": "tmdb",
+            "group": "Browse"
+        },
+        {
+            "key": "tmdb.language/movie",
+            "id": "tmdb.language",
+            "type": "movie",
+            "name": "Browse by language · Films",
+            "source": "tmdb",
+            "group": "Browse"
+        },
+        {
+            "key": "tmdb.language/series",
+            "id": "tmdb.language",
+            "type": "series",
+            "name": "Browse by language · Series",
+            "source": "tmdb",
+            "group": "Browse"
+        },
+        {
+            "key": "streaming.nfx/movie",
+            "id": "streaming.nfx",
+            "type": "movie",
+            "name": "Netflix · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.nfx/series",
+            "id": "streaming.nfx",
+            "type": "series",
+            "name": "Netflix · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.amp/movie",
+            "id": "streaming.amp",
+            "type": "movie",
+            "name": "Prime Video · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.amp/series",
+            "id": "streaming.amp",
+            "type": "series",
+            "name": "Prime Video · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.dnp/movie",
+            "id": "streaming.dnp",
+            "type": "movie",
+            "name": "Disney+ · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.dnp/series",
+            "id": "streaming.dnp",
+            "type": "series",
+            "name": "Disney+ · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.atp/movie",
+            "id": "streaming.atp",
+            "type": "movie",
+            "name": "Apple TV+ · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.atp/series",
+            "id": "streaming.atp",
+            "type": "series",
+            "name": "Apple TV+ · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.hbm/movie",
+            "id": "streaming.hbm",
+            "type": "movie",
+            "name": "HBO Max · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.hbm/series",
+            "id": "streaming.hbm",
+            "type": "series",
+            "name": "HBO Max · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.pmp/movie",
+            "id": "streaming.pmp",
+            "type": "movie",
+            "name": "Paramount+ · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.pmp/series",
+            "id": "streaming.pmp",
+            "type": "series",
+            "name": "Paramount+ · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.sky/movie",
+            "id": "streaming.sky",
+            "type": "movie",
+            "name": "Sky Go · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.sky/series",
+            "id": "streaming.sky",
+            "type": "series",
+            "name": "Sky Go · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.hay/series",
+            "id": "streaming.hay",
+            "type": "series",
+            "name": "Hayu · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.dpe/movie",
+            "id": "streaming.dpe",
+            "type": "movie",
+            "name": "Discovery+ · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.dpe/series",
+            "id": "streaming.dpe",
+            "type": "series",
+            "name": "Discovery+ · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.mub/movie",
+            "id": "streaming.mub",
+            "type": "movie",
+            "name": "MUBI · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.mub/series",
+            "id": "streaming.mub",
+            "type": "series",
+            "name": "MUBI · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.nfk/movie",
+            "id": "streaming.nfk",
+            "type": "movie",
+            "name": "Netflix Kids · Films",
+            "source": "streaming",
+            "group": "Streaming services"
+        },
+        {
+            "key": "streaming.nfk/series",
+            "id": "streaming.nfk",
+            "type": "series",
+            "name": "Netflix Kids · Series",
+            "source": "streaming",
+            "group": "Streaming services"
+        }
+    ],
+    "catalogGroups": [
+        {
+            "id": "essentials",
+            "name": "Essentials",
+            "description": "Popular and trending films and series. A good start.",
+            "catalogs": [
+                "tmdb.trending/movie",
+                "tmdb.trending/series",
+                "tmdb.top/movie",
+                "tmdb.top/series"
+            ]
+        },
+        {
+            "id": "streaming",
+            "name": "Streaming services",
+            "description": "Trending, then what's on Netflix, Prime Video, Disney+, Apple TV+ and more.",
+            "catalogs": [
+                "tmdb.trending/movie",
+                "tmdb.trending/series",
+                "streaming.nfx/movie",
+                "streaming.nfx/series",
+                "streaming.amp/movie",
+                "streaming.amp/series",
+                "streaming.dnp/movie",
+                "streaming.dnp/series",
+                "streaming.atp/series",
+                "streaming.hbm/series",
+                "streaming.pmp/series",
+                "streaming.sky/series"
+            ]
+        },
+        {
+            "id": "family",
+            "name": "Family",
+            "description": "Disney+ and Netflix Kids first, then popular films. Nothing for adults only.",
+            "catalogs": [
+                "streaming.dnp/movie",
+                "streaming.dnp/series",
+                "streaming.nfk/movie",
+                "streaming.nfk/series",
+                "tmdb.top/movie"
+            ]
+        },
+        {
+            "id": "everything",
+            "name": "Everything",
+            "description": "Every shelf above, for browsing a lot.",
+            "catalogs": [
+                "tmdb.top/movie",
+                "tmdb.top/series",
+                "tmdb.trending/movie",
+                "tmdb.trending/series",
+                "tmdb.top_rated/movie",
+                "tmdb.top_rated/series",
+                "tmdb.airing_today/series",
+                "tvdb.trending/movie",
+                "tvdb.trending/series",
+                "tvmaze.schedule/series",
+                "tvdb.genres/movie",
+                "tvdb.genres/series",
+                "tmdb.year/movie",
+                "tmdb.year/series",
+                "tmdb.language/movie",
+                "tmdb.language/series",
+                "streaming.nfx/movie",
+                "streaming.nfx/series",
+                "streaming.amp/movie",
+                "streaming.amp/series",
+                "streaming.dnp/movie",
+                "streaming.dnp/series",
+                "streaming.atp/movie",
+                "streaming.atp/series",
+                "streaming.hbm/movie",
+                "streaming.hbm/series",
+                "streaming.pmp/movie",
+                "streaming.pmp/series",
+                "streaming.sky/movie",
+                "streaming.sky/series",
+                "streaming.hay/series",
+                "streaming.dpe/movie",
+                "streaming.dpe/series",
+                "streaming.mub/movie",
+                "streaming.mub/series",
+                "streaming.nfk/movie",
+                "streaming.nfk/series"
+            ]
+        }
+    ]
+}
