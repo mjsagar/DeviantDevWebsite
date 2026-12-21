@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "0.5.39",
+  "versionCode": 58,
+  "versionName": "0.6.0",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "a3a26f445ec921712f1caeccec1480f4a591e73d598a48da82c8d2fcc902b5d8",
-  "notes": "Sound now plays on channels whose audio your TV can't decode itself, like the MP2 sound of many UK channels on a Fire TV Stick.",
+  "sha256": "001a4b49a5f0588adb4e1a46f2d9db3f63d64baf99775ad56f52939941f0ede5",
+  "notes": "Per-profile watch history so each person's Home learns separately, faster background guide updates, playback recovery after pausing in the background, and stronger Plus Remote security and streaming.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "26ae86422715e561651b2c57510164142cb0c46de746460d7a3addcf5805fd53"
+  "sha256FireOs6": "83dc9272b74b217f4d80e2349f869f47c5f69745be518e1245376ce86a152246"
 }
