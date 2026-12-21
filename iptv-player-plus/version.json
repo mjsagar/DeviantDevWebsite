@@ -1,9 +1,9 @@
 {
-  "versionCode": 56,
-  "versionName": "0.5.38",
+  "versionCode": 57,
+  "versionName": "0.5.39",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "ac5deb1a63e109a3318f15a6c0bab760741eb6a1e0be64cfca13019944aefe98",
-  "notes": "The TV guide no longer shows made-up \"TimeShift\" listings: those channels now get real listings from your other guides or Sky.",
+  "sha256": "a3a26f445ec921712f1caeccec1480f4a591e73d598a48da82c8d2fcc902b5d8",
+  "notes": "Sound now plays on channels whose audio your TV can't decode itself, like the MP2 sound of many UK channels on a Fire TV Stick.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "f5cc9351a911dfbd188af7464647f90944cab01df53cc55456582f56c9d78d1f"
+  "sha256FireOs6": "26ae86422715e561651b2c57510164142cb0c46de746460d7a3addcf5805fd53"
 }
