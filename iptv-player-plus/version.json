@@ -1,9 +1,9 @@
 {
-  "versionCode": 55,
-  "versionName": "0.5.37",
+  "versionCode": 56,
+  "versionName": "0.5.38",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "38fc15c4fe5e6cfcab2c00180c3485cb13b0153bcd3733a95cdd8137ee1d3f63",
-  "notes": "Fixes overlapping programme details in the TV guide, keeps Watch next open when a film's credits finish, and frees cached pictures and trailers when memory runs low on long sessions.",
+  "sha256": "ac5deb1a63e109a3318f15a6c0bab760741eb6a1e0be64cfca13019944aefe98",
+  "notes": "The TV guide no longer shows made-up \"TimeShift\" listings: those channels now get real listings from your other guides or Sky.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "6596bd3c93f318b8efc9ea7c68bc4b1c2236495022b53866b7c7698b9a91cfed"
+  "sha256FireOs6": "f5cc9351a911dfbd188af7464647f90944cab01df53cc55456582f56c9d78d1f"
 }
