@@ -1,9 +1,9 @@
 {
-  "versionCode": 61,
-  "versionName": "0.6.3",
+  "versionCode": 62,
+  "versionName": "0.6.4",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "d57f1e29807cc4a55a03efaaf018d9f309564b399077a1bffe51bc293fa60351",
-  "notes": "Channel cards look much better, with sharp, full-size logos found online and a styled card for channels without one. Faster start-up, Home, guide and large playlists.",
+  "sha256": "0f6dd5735ae61d864494e87bad2de7307d9e3ce5ec3580452d49f33086a6ebe6",
+  "notes": "Glass menus blur the picture behind them on the Shield again.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "b5d70e9ab4e0cd59ff2e8fb6711325e6678c2ac1383035efe78ca78198fd9160"
+  "sha256FireOs6": "89d59de2084dd0fa4e1edaef13fdbb63291fe04aecfa948709ca4f13bd01f800"
 }
