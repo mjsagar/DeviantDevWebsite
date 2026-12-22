@@ -1,9 +1,9 @@
 {
-  "versionCode": 68,
-  "versionName": "0.6.10",
+  "versionCode": 69,
+  "versionName": "0.6.11",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "0bc74c352e0d713c2e0339819e72c544844e33539411273f6b9cf16212c7bdf4",
-  "notes": "Shorter side menu: Search, Home, Live TV, Guide, Films & series, My stuff, and Settings at the bottom. Films and series share one page with tabs, as do Recordings and Libraries. Sport opens from a new Sport today row on Home and from the guide.",
+  "sha256": "61d034b2f0e1ce19f14424e5645e36318c067bc8ba6b179fb60f8b5a7843aa41",
+  "notes": "On TV now rows on Home show the programme's picture and details at the top. Channel logos fill their boxes, and long guide titles end in \u2026. The guide grows with the TV's font size. Setup and Settings focus fixes, TalkBack improvements, a lighter mode for low-memory TVs, and no 'behind live' text over the picture in Live TV.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "c5d250d43ea153d8cd9805406f200aa24e4da9ca566238102c5d30736429e819"
+  "sha256FireOs6": "72aa9b3b8b47678ea524bc93a1f006cc47cf41c12cff29773209920534764310"
 }
