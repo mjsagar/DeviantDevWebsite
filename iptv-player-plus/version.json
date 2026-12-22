@@ -1,9 +1,9 @@
 {
-  "versionCode": 71,
-  "versionName": "0.6.13",
+  "versionCode": 72,
+  "versionName": "0.6.14",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "090d7788973368d2084e7c2295dce0b3fad286295438f034bbde388ab6de5534",
-  "notes": "Pressing Back while the app is starting no longer closes it.",
+  "sha256": "d9af57259a16b8fff0a1bf4744a7bbfceb8c928d3c2da7926d22899e7fa812a0",
+  "notes": "In the TV guide, the last channel's programme details now open fully on screen.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "56940aac001b2933adf21c0cb2c7daf545c766429920fcdba551a63883743f6a"
+  "sha256FireOs6": "f95def53ab82251f1f575cd93ed94db50e35dd15eaf72997eddcbd6f92e63057"
 }
