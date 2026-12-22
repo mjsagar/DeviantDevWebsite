@@ -1,9 +1,9 @@
 {
-  "versionCode": 70,
-  "versionName": "0.6.12",
+  "versionCode": 71,
+  "versionName": "0.6.13",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "11b413b6fad604dd3f7ae4aa543a7c5723f42aab66dc7c0def054dbc546c8833",
-  "notes": "The guide keeps the highlighted programme on screen as you move right. Back on Films & series and My stuff goes to the tabs before the menu. The film player's Up Next card sits inside the TV's safe area, and small notes in Settings are easier to read.",
+  "sha256": "090d7788973368d2084e7c2295dce0b3fad286295438f034bbde388ab6de5534",
+  "notes": "Pressing Back while the app is starting no longer closes it.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "8a20202896f3fdc65d6eff25a6ad4b405c582d2d634a8aa7f83bff539d2f51b6"
+  "sha256FireOs6": "56940aac001b2933adf21c0cb2c7daf545c766429920fcdba551a63883743f6a"
 }
