@@ -1,9 +1,9 @@
 {
-  "versionCode": 62,
-  "versionName": "0.6.4",
+  "versionCode": 63,
+  "versionName": "0.6.5",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "0f6dd5735ae61d864494e87bad2de7307d9e3ce5ec3580452d49f33086a6ebe6",
-  "notes": "Glass menus blur the picture behind them on the Shield again.",
+  "sha256": "7a087449f961cd86a4d99204b167c941a85d903eba135a8f7e08d82a3ee36c9d",
+  "notes": "New Sky UK channel group: your UK channels without duplicates, in Sky's order and numbers, each with a guide and logo. Plus recording, rewind, guide and message fixes.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "89d59de2084dd0fa4e1edaef13fdbb63291fe04aecfa948709ca4f13bd01f800"
+  "sha256FireOs6": "77a8c5b53562db41f235032721630f68a4a827f4a3ea7d344a566f987daae3f3"
 }
