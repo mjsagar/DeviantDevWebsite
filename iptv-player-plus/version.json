@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "0.6.6",
+  "versionCode": 65,
+  "versionName": "0.6.7",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "74677dd339079af6019ff07c00fb08fd8ab86edfa9f65fac613a1721b1019cb8",
-  "notes": "Home opens on recommended films and series; a channel plays at the top only when you rest on its card for 2 seconds.",
+  "sha256": "7ab391cb327ff899dc01c8f5516bd6d9b3fa42639b3d3249663bbaeed8a9c826",
+  "notes": "Home: going back up shows the whole recommendations carousel, and the Home button or Home in the menu takes you to the top.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "032882bde1b12b01c03660483ee94d873b0f1bb9ed29739c10410be09f973c06"
+  "sha256FireOs6": "78a16a222a16b7e47ab9ca6223f6c08b850857297a18b04616cef8d2a6ed2787"
 }
