@@ -1,9 +1,9 @@
 {
-  "versionCode": 66,
-  "versionName": "0.6.8",
+  "versionCode": 67,
+  "versionName": "0.6.9",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "23ab1643f1a85941ba2a182ce9400c40a7f54294bdcbb39da042b579bfed9356",
-  "notes": "Live TV: OK brings up a player bar to pause, rewind and go back to live; hold OK for the guide. Live rewind is on by default, Assistant and media keys control playback, and the screensaver works when nothing's playing.",
+  "sha256": "721fb23fb3dbdfab6571d2668bac0747ad95a4c44af11f144140fe734ce95901",
+  "notes": "Clearer rows and focus, subtitles that follow your TV's caption setting, a shorter Live TV options panel, hold to scrub, and Playback settings in groups.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "047d0ba27fa29f9875f58d8ac1882a27feff41537c1ecfef6e70785455c137cf"
+  "sha256FireOs6": "7cb9b8b33cd4a95560df5d20674cccde1f5df48e0b81d66b93c5686befd635e2"
 }
