@@ -1,9 +1,9 @@
 {
-  "versionCode": 74,
-  "versionName": "0.6.16",
+  "versionCode": 75,
+  "versionName": "0.6.17",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "16a8377baad0f46b02a170de5532c3da88400e0de713151974a09ca8579a66bd",
-  "notes": "Sport today on Home shows each game with the teams' crests. A film's trailer no longer takes focus from Play or shows captions over the page. Moving onto the Libraries tab keeps focus on the tab.",
+  "sha256": "9d647e71f222564a45db8939dd89a412f2adbb5249ff73a09255d4ae365e7176",
+  "notes": "Fixes a crash on Home when the TV guide lists the same programme slot twice.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "a11af18ac2db0194b56e8f12450fc83d3173dbbc52ed59019f8e9152c98ba11f"
+  "sha256FireOs6": "f8730e1e3173bf7fd89b31f242a475f7582fda188b162355958d40a8c1de8895"
 }
