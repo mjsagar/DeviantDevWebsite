@@ -1,9 +1,9 @@
 {
-  "versionCode": 63,
-  "versionName": "0.6.5",
+  "versionCode": 64,
+  "versionName": "0.6.6",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "7a087449f961cd86a4d99204b167c941a85d903eba135a8f7e08d82a3ee36c9d",
-  "notes": "New Sky UK channel group: your UK channels without duplicates, in Sky's order and numbers, each with a guide and logo. Plus recording, rewind, guide and message fixes.",
+  "sha256": "74677dd339079af6019ff07c00fb08fd8ab86edfa9f65fac613a1721b1019cb8",
+  "notes": "Home opens on recommended films and series; a channel plays at the top only when you rest on its card for 2 seconds.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "77a8c5b53562db41f235032721630f68a4a827f4a3ea7d344a566f987daae3f3"
+  "sha256FireOs6": "032882bde1b12b01c03660483ee94d873b0f1bb9ed29739c10410be09f973c06"
 }
