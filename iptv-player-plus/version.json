@@ -1,9 +1,9 @@
 {
-  "versionCode": 78,
-  "versionName": "0.6.20",
+  "versionCode": 79,
+  "versionName": "0.6.21",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "2fc6d4ed6602abc2eb5eda8091d054152a137b468eb4475788e3f5caebc60ae3",
-  "notes": "Recording now works on HLS channels that send audio separately from video.",
+  "sha256": "9b296af3f4b55c04f4d9b354d4f20bac0850129cedcdaf1876492b89757b1e09",
+  "notes": "Watch HLS recordings with separate audio while they record, and cleaner video in those recordings.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "062e521503190a314d7b61c7b303ccc7e10b860b9802284dc5bb7f563e05170d"
+  "sha256FireOs6": "3f5681b389f59defb3084207ff7a421b10de444480a2dd4cd7bf1863eccbaaab"
 }
