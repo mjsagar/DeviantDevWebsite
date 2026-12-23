@@ -1,9 +1,9 @@
 {
-  "versionCode": 77,
-  "versionName": "0.6.19",
+  "versionCode": 78,
+  "versionName": "0.6.20",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "f7b05b424631503f2cdab061abbfdf6d153984d65fbfb1196714e76248caeed0",
-  "notes": "Sport: Back from the team channel picker now keeps the channels you ticked.",
+  "sha256": "2fc6d4ed6602abc2eb5eda8091d054152a137b468eb4475788e3f5caebc60ae3",
+  "notes": "Recording now works on HLS channels that send audio separately from video.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "8aed65d2eec1e5ee80e2a18fc8489a7dee5344f422767f10150f3a73d48de653"
+  "sha256FireOs6": "062e521503190a314d7b61c7b303ccc7e10b860b9802284dc5bb7f563e05170d"
 }
