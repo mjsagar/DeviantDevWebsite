@@ -1,9 +1,9 @@
 {
-  "versionCode": 80,
-  "versionName": "0.6.22",
+  "versionCode": 81,
+  "versionName": "0.6.23",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "47fc339927f297925c69f9edd548cd277c24a109c8052a5ee28e243061c653df",
-  "notes": "Recordings now show as series and films, with a series page and Record every episode.",
+  "sha256": "6ced6b6bf6458dea9a78dc7138ae4758ad4b06f35d85ee1796e2c35ad20bff88",
+  "notes": "Live TV: pausing stays paused, and after a pause the player bar shows how far behind live you are, with Live to catch up (also without live rewind). Fixes resuming jumping straight to live after the app had been restarted.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "d9c6588e07bf7b6f076f482ae819fe544382fdf1d7e58fe37234475d9f230fe4"
+  "sha256FireOs6": "f37c40c565446b4a0e6b4670adaa8ddd686cddb4c472ebd8b82fa2e0c852df9a"
 }
