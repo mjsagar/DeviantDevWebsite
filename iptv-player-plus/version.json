@@ -1,9 +1,9 @@
 {
-  "versionCode": 84,
-  "versionName": "0.6.26",
+  "versionCode": 85,
+  "versionName": "0.6.27",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "2d745f57eba06d5a1403a5ac5ba3e3560cd87cd3e7cbe1c85f806d487afe8a0a",
-  "notes": "Guide: programme tiles say hold OK to record, and the Menu button opens a programme's options (Record, Remind me and more).",
+  "sha256": "4dbad5da5a937f92e22c197c184991863596269af311ec0e1b0e730bf55703b3",
+  "notes": "Live TV: a long pause carries on where you stopped, even with Live rewind off or when the TV's screensaver comes on. A channel that plays sound but no picture tunes again by itself.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "40f8f5246eab501c371c37f3f96ed5ed941fa6978606529fb9d36bda41211243"
+  "sha256FireOs6": "c68de48128dddf76d2226e78ca3075b0799f5e0897ac38548638b5f7fe29712d"
 }
