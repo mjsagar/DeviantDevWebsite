@@ -1,9 +1,9 @@
 {
-  "versionCode": 85,
-  "versionName": "0.6.27",
+  "versionCode": 86,
+  "versionName": "0.6.28",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "4dbad5da5a937f92e22c197c184991863596269af311ec0e1b0e730bf55703b3",
-  "notes": "Live TV: a long pause carries on where you stopped, even with Live rewind off or when the TV's screensaver comes on. A channel that plays sound but no picture tunes again by itself.",
+  "sha256": "8c32e67efae9055c38f091234123515ca5cd203a373aa02540917c935fe5b48b",
+  "notes": "Films and series: choosing an episode (or Play) when no addon has a playable stream now says so, naming the episode.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "c68de48128dddf76d2226e78ca3075b0799f5e0897ac38548638b5f7fe29712d"
+  "sha256FireOs6": "2b70d0b1d5b5a6ea49f931859fdac9d8dda56fb4efeb3ed1cabb525c75ce6930"
 }
