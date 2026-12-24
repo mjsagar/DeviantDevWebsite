@@ -1,9 +1,9 @@
 {
-  "versionCode": 82,
-  "versionName": "0.6.24",
+  "versionCode": 83,
+  "versionName": "0.6.25",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "84097fb4b886cb912d8b1a11973c45b6ffa9b98344be01425c1e955c80ab89e5",
-  "notes": "Films and series: a Change stream button in the player picks another stream for what you're watching and carries on from the same point.",
+  "sha256": "fe1ec15cbd6eefb96d1b89a4b4ff0b74a787dd0414980727b97eaf2e664940a4",
+  "notes": "Films and series: Back from a film or series page goes back to the page you came from, even after using the Home button.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "8b6646bc009ae184305181fea483e27275d1542d93648a17fcb9dcac237feb1e"
+  "sha256FireOs6": "3a35b65c5e4b0a4793f82171a33c1b4e0d1df998bcce0147d5ae6663e59582c1"
 }
