@@ -1,9 +1,9 @@
 {
-  "versionCode": 81,
-  "versionName": "0.6.23",
+  "versionCode": 82,
+  "versionName": "0.6.24",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "6ced6b6bf6458dea9a78dc7138ae4758ad4b06f35d85ee1796e2c35ad20bff88",
-  "notes": "Live TV: pausing stays paused, and after a pause the player bar shows how far behind live you are, with Live to catch up (also without live rewind). Fixes resuming jumping straight to live after the app had been restarted.",
+  "sha256": "84097fb4b886cb912d8b1a11973c45b6ffa9b98344be01425c1e955c80ab89e5",
+  "notes": "Films and series: a Change stream button in the player picks another stream for what you're watching and carries on from the same point.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "f37c40c565446b4a0e6b4670adaa8ddd686cddb4c472ebd8b82fa2e0c852df9a"
+  "sha256FireOs6": "8b6646bc009ae184305181fea483e27275d1542d93648a17fcb9dcac237feb1e"
 }
