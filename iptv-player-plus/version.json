@@ -1,9 +1,9 @@
 {
-  "versionCode": 93,
-  "versionName": "0.6.35",
+  "versionCode": 94,
+  "versionName": "0.6.36",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "3bfa9d9f66f732fbbf59eedbe598044eabf6402d154f9436fcd381dedcea08d6",
-  "notes": "Your favourites, hidden channels, names, recordings and places in films now stay when your IPTV login or your provider's links change, and Settings \u2192 Sources & channels has Change login. Films and series match each TV's screen, so a 1080p TV no longer picks 4K copies when there's another. Plus takes less memory on Fire TVs and other small devices.",
+  "sha256": "9868587e9e6cc38e5e771e92a6b00b5b3ebfc6f34662d978fe3c197410ab30d9",
+  "notes": "Series in My list now show a tag, like \"2 new\", when there are new episodes you haven't watched. Specials aren't counted. On your provider's series, specials now come after the seasons, so Play starts with the first real episode.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "bb3f4c1f47aee5a77a4847af5ebef53b43828954fb1dd3774e31615fac44d749"
+  "sha256FireOs6": "63b9b2f66368245f00b75d6ba8cc5c0a643d47092f245a305d2ba579f4574ab2"
 }
