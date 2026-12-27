@@ -1,720 +1,292 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deviant Dev — Independent Developer Studio & Tooling Lab</title>
-    <meta name="description" content="Deviant Dev crafts high-performance developer tools, native iOS apps, and AI-powered platforms that challenge conventional software.">
-    <meta name="keywords" content="Deviant Dev, developer tools, SwaggerEditor, OpenAPI 3.0, Monaco Editor, Tech Radar, AI Mind Map, iOS apps">
+    <meta name="description" content="Deviant Dev crafts high-performance developer tools, native iOS apps, Android TV apps and AI-powered platforms that challenge conventional software.">
+    <meta name="theme-color" content="#07080a">
     <meta property="og:title" content="Deviant Dev — Independent Developer Studio & Tooling Lab">
     <meta property="og:description" content="High-performance developer tools, native iOS apps, and AI-powered platforms that challenge conventional software.">
-    <meta property="og:image" content="Dlogo.png">
+    <meta property="og:image" content="https://deviantdev.co.uk/Dlogo.png">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="Dlogomin.png">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="module" src="home.js"></script>
 </head>
 <body>
-    <!-- Navigation Header -->
-    <header>
-        <nav>
-            <div class="brand-wrapper" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-                <img src="Dlogomin.png" alt="Deviant Dev Logo" class="logo">
-                <div class="brand-title">
-                    Deviant Dev
-                    <span class="brand-badge">STUDIO</span>
-                </div>
-            </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <div class="nav-links-wrapper">
-                <ul>
-                    <li><a href="#home" class="active">Home</a></li>
-                    <li><a href="#products">Products</a></li>
-                    <li><a href="#capabilities">Capabilities</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="mark" viewBox="0 0 100 100">
+                <path d="M0 0H100A100 100 0 0 1 0 100Z"/>
+                <path d="M100 100V64A36 36 0 0 0 64 100Z"/>
+            </symbol>
+            <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+            <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+            <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></g></symbol>
+        </defs>
+    </svg>
 
-                <div class="nav-actions">
-                    <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="btn-github-nav">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Mobile Hamburger Toggle -->
-            <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
-                <span></span>
-                <span></span>
-                <span></span>
+    <header class="site-header">
+        <nav class="nav" aria-label="Main">
+            <a class="brand" href="#home" aria-label="Deviant Dev, back to top">
+                <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+                <span class="brand-name">DeviantDev</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#products">Products</a></li>
+                <li><a href="#capabilities">Capabilities</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="nav-gh"><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+            </ul>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span>
             </button>
         </nav>
     </header>
 
-    <!-- Mobile Drawer Menu -->
-    <div class="mobile-drawer">
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#products">Products</a></li>
-            <li><a href="#capabilities">Capabilities</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a></li>
-        </ul>
-    </div>
-
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <div class="pill-badge">
-                    <span class="dot"></span>
-                    <span>Independent Engineering Studio &amp; Tooling Lab</span>
+    <main id="main">
+        <!-- HERO -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <div class="hero-stage" aria-hidden="true">
+                <div class="hero-fallback">
+                    <div class="fallback-grid"></div>
+                    <svg class="fallback-mark"><use href="#mark"/></svg>
                 </div>
-                <h1>
-                    Building Developer Tools &amp; AI Apps <span class="highlight">That Break The Mold</span>
+                <canvas id="scene" class="scene"></canvas>
+                <div class="hero-vignette"></div>
+            </div>
+
+            <div class="hero-inner">
+                <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Independent engineering studio &amp; tooling lab</p>
+                <h1 id="hero-title" class="hero-title">
+                    <span class="line">Developer tools</span>
+                    <span class="line">&amp; AI apps that</span>
+                    <span class="line accent">break the mold.</span>
                 </h1>
-                <p>
-                    We design and build high-performance developer tools, native iOS applications, and AI-powered platforms engineered for developers who value precision, speed, and craft.
-                </p>
-                <div class="hero-actions">
-                    <button class="cta-button primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
-                        <span>Explore Products</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </button>
-                    <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="cta-button secondary">
-                        <i class="fab fa-github"></i>
-                        <span>View GitHub Studio</span>
-                    </a>
+                <p class="hero-lead">We design and build high-performance developer tools, native iOS applications, and AI-powered platforms engineered for developers who value precision, speed, and craft.</p>
+                <div class="hero-ctas">
+                    <a class="btn btn-primary" href="#products">Explore products <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    <a class="btn btn-ghost" href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg> View GitHub studio</a>
                 </div>
+            </div>
 
-                <!-- Interactive Hero Product Showcase Frame -->
-                <div class="hero-showcase">
-                    <div class="showcase-header">
-                        <div class="window-dots">
-                            <span class="dot-red"></span>
-                            <span class="dot-yellow"></span>
-                            <span class="dot-green"></span>
-                        </div>
-                        <div class="showcase-tabs">
-                            <button class="showcase-tab active" data-target="tab-swagger">SwaggerEditor</button>
-                            <button class="showcase-tab" data-target="tab-techradar">Tech Radar</button>
-                            <button class="showcase-tab" data-target="tab-aimindmap">AI Mind Map</button>
-                        </div>
-                        <div class="showcase-meta">
-                            <span class="status-indicator">●</span>
-                            <span>v3.0 Engine Active</span>
-                        </div>
-                    </div>
-
-                    <div class="showcase-body">
-                        <!-- Tab 1: SwaggerEditor Preview -->
-                        <div id="tab-swagger" class="tab-pane active">
-                            <div class="code-preview-grid">
-                                <div class="code-col">
-                                    <span class="code-label">// OpenAPI 3.0 Spec • Monaco Live Validator</span>
-                                    <code>
-                                        <span class="kw">openapi</span>: <span class="str">"3.0.3"</span><br>
-                                        <span class="prop">info</span>:<br>
-                                        &nbsp;&nbsp;<span class="prop">title</span>: <span class="str">"Deviant Cloud API"</span><br>
-                                        &nbsp;&nbsp;<span class="prop">version</span>: <span class="str">"2.4.0"</span><br>
-                                        <span class="prop">paths</span>:<br>
-                                        &nbsp;&nbsp;<span class="prop">/v1/workspaces</span>:<br>
-                                        &nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">get</span>:<br>
-                                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">summary</span>: <span class="str">"List active environments"</span><br>
-                                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">responses</span>:<br>
-                                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="val">200</span>: <span class="comment">{ $ref: '#/components/schemas/Workspace' }</span>
-                                    </code>
-                                </div>
-                                <div class="preview-col">
-                                    <div>
-                                        <div class="preview-badge-row">
-                                            <span class="badge-tag"><i class="fas fa-check-circle" style="color: #10b981;"></i> Spec Valid</span>
-                                            <span class="badge-tag">Monaco Core</span>
-                                            <span class="badge-tag">6 Viewers</span>
-                                        </div>
-                                        <div class="preview-title">Monaco-Powered OpenAPI Editor</div>
-                                        <div class="preview-desc">
-                                            Write OpenAPI specs with real-time linting, multi-viewer live preview (Swagger UI, Redoc, Deviant Viewer), and custom rule enforcement.
-                                        </div>
-                                    </div>
-                                    <div class="preview-actions">
-                                        <a href="swaggereditor.html" class="preview-btn cta-button primary">
-                                            <span>Product Details</span>
-                                            <i class="fas fa-arrow-right"></i>
-                                        </a>
-                                        <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="preview-btn cta-button secondary">
-                                            <i class="fab fa-github"></i>
-                                            <span>Repository</span>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Tab 2: Tech Radar Preview -->
-                        <div id="tab-techradar" class="tab-pane">
-                            <div class="code-preview-grid">
-                                <div class="code-col">
-                                    <span class="code-label">// Enterprise Radar Matrix • Live Quadrants</span>
-                                    <code>
-                                        <span class="comment">// Quadrant Evaluation Pipeline</span><br>
-                                        <span class="kw">const</span> <span class="prop">radarRings</span> = [<br>
-                                        &nbsp;&nbsp;{ <span class="prop">name</span>: <span class="str">"ADOPT"</span>, <span class="prop">confidence</span>: <span class="val">0.98</span> },<br>
-                                        &nbsp;&nbsp;{ <span class="prop">name</span>: <span class="str">"TRIAL"</span>, <span class="prop">confidence</span>: <span class="val">0.82</span> },<br>
-                                        &nbsp;&nbsp;{ <span class="prop">name</span>: <span class="str">"ASSESS"</span>, <span class="prop">confidence</span>: <span class="val">0.65</span> },<br>
-                                        &nbsp;&nbsp;{ <span class="prop">name</span>: <span class="str">"HOLD"</span>, <span class="prop">riskFactor</span>: <span class="val">"High"</span> }<br>
-                                        ];<br>
-                                        <span class="kw">await</span> <span class="prop">radar</span>.<span class="prop">computeAiInsights</span>(blips);
-                                    </code>
-                                </div>
-                                <div class="preview-col">
-                                    <div>
-                                        <div class="preview-badge-row">
-                                            <span class="badge-tag"><i class="fas fa-satellite-dish" style="color: #38bdf8;"></i> 2D / 3D Canvas</span>
-                                            <span class="badge-tag">AI Categorization</span>
-                                            <span class="badge-tag">Azure SSO</span>
-                                        </div>
-                                        <div class="preview-title">Enterprise Technology Radar</div>
-                                        <div class="preview-desc">
-                                            Manage strategic engineering landscapes with interactive multi-dimensional radar visualizations and automated AI technology assessments.
-                                        </div>
-                                    </div>
-                                    <div class="preview-actions">
-                                        <a href="techradar.html" class="preview-btn cta-button primary">
-                                            <span>Product Details</span>
-                                            <i class="fas fa-arrow-right"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Tab 3: AI Mind Map Preview -->
-                        <div id="tab-aimindmap" class="tab-pane">
-                            <div class="code-preview-grid">
-                                <div class="code-col">
-                                    <span class="code-label">// Generative Graph Simulation • D3 Engine</span>
-                                    <code>
-                                        <span class="comment">// Prompt Decomposition -> Node Graph</span><br>
-                                        <span class="kw">const</span> <span class="prop">prompt</span> = <span class="str">"Distributed consensus protocols"</span>;<br>
-                                        <span class="kw">const</span> <span class="prop">branches</span> = <span class="kw">await</span> <span class="prop">aiMind</span>.<span class="prop">expandNode</span>({<br>
-                                        &nbsp;&nbsp;<span class="prop">root</span>: <span class="str">"Raft &amp; Paxos Algorithms"</span>,<br>
-                                        &nbsp;&nbsp;<span class="prop">depth</span>: <span class="val">3</span>,<br>
-                                        &nbsp;&nbsp;<span class="prop">layout</span>: <span class="str">"force-directed-radial"</span><br>
-                                        });<br>
-                                        <span class="comment">// Output: 24 connected visual vertices</span>
-                                    </code>
-                                </div>
-                                <div class="preview-col">
-                                    <div>
-                                        <div class="preview-badge-row">
-                                            <span class="badge-tag"><i class="fas fa-brain" style="color: #c084fc;"></i> D3 Force Graph</span>
-                                            <span class="badge-tag">OpenAI Engine</span>
-                                            <span class="badge-tag">Live Canvas</span>
-                                        </div>
-                                        <div class="preview-title">AI Mind Map Visualizer</div>
-                                        <div class="preview-desc">
-                                            Transform raw thoughts and complex subjects into fully interactive, expanding visual mind maps in seconds using generative intelligence.
-                                        </div>
-                                    </div>
-                                    <div class="preview-actions">
-                                        <a href="aimindmap.html" class="preview-btn cta-button primary">
-                                            <span>Product Details</span>
-                                            <i class="fas fa-arrow-right"></i>
-                                        </a>
-                                        <a href="https://aimindmap.deviantdev.co.uk/" target="_blank" rel="noopener noreferrer" class="preview-btn cta-button secondary">
-                                            <i class="fas fa-external-link-alt"></i>
-                                            <span>Launch App</span>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="hero-foot" aria-hidden="true">
+                <span>United Kingdom</span>
+                <span class="scroll-cue">Scroll</span>
+                <span>TypeScript · Swift · Kotlin</span>
             </div>
         </section>
 
-        <!-- Metrics Strip -->
-        <div class="metrics-strip">
-            <div class="metric-item">
-                <div class="metric-value">6+</div>
-                <div class="metric-label">Shipped Applications</div>
-            </div>
-            <div class="metric-item">
-                <div class="metric-value">100%</div>
-                <div class="metric-label">Native &amp; Full-Stack</div>
-            </div>
-            <div class="metric-item">
-                <div class="metric-value">Open</div>
-                <div class="metric-label">Source &amp; Cloud Tools</div>
-            </div>
-            <div class="metric-item">
-                <div class="metric-value">Fast</div>
-                <div class="metric-label">Performance First</div>
-            </div>
-        </div>
+        <!-- STATS -->
+        <section class="stats" aria-label="Studio at a glance">
+            <dl class="stats-grid">
+                <div class="stat reveal"><dt>Shipped applications</dt><dd>6+</dd></div>
+                <div class="stat reveal"><dt>Native &amp; full-stack</dt><dd>100%</dd></div>
+                <div class="stat reveal"><dt>Source &amp; cloud tools</dt><dd>Open</dd></div>
+                <div class="stat reveal"><dt>Performance first</dt><dd>Fast</dd></div>
+            </dl>
+        </section>
 
-        <!-- Products Bento Grid Section -->
-        <section id="products" class="section-wrapper">
-            <div class="section-header">
-                <div class="pill-badge">
-                    <span>ENGINEERED SOFTWARE CATALOGUE</span>
-                </div>
-                <h2>Built for Scale, Craft &amp; Speed</h2>
-                <p>
-                    Every application in the Deviant Dev portfolio is engineered to solve acute developer and user workflows with zero compromise on ergonomics.
-                </p>
-            </div>
+        <!-- PRODUCTS -->
+        <section id="products" class="section products" aria-labelledby="products-title">
+            <header class="section-head reveal">
+                <p class="kicker">01 — Engineered software catalogue</p>
+                <h2 id="products-title">Built for scale, craft &amp; speed</h2>
+                <p class="section-lead">Every application in the Deviant Dev portfolio is engineered to solve acute developer and user workflows with zero compromise on ergonomics.</p>
+            </header>
 
-            <div class="bento-grid">
-                <!-- Flagship Card: SwaggerEditor -->
-                <div class="bento-card col-8">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge">
-                                <i class="fas fa-code"></i>
-                            </div>
-                            <span class="card-status-pill live">● FLAGSHIP WEB APP</span>
-                        </div>
+            <ul class="product-grid">
+                <li class="card card-feature reveal" style="--hue: #c1ff72">
+                    <div class="card-body">
+                        <p class="card-tag"><span class="dot"></span>Flagship web app</p>
                         <h3>SwaggerEditor</h3>
-                        <p>
-                            Modern OpenAPI 3.0 editor built with React and the VS Code Monaco editor core. Features real-time AST linting, custom JavaScript rule creation, 6 documentation preview engines, and team role-based permissions.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">React 18</span>
-                            <span class="tech-tag">Monaco Editor</span>
-                            <span class="tech-tag">Express.js</span>
-                            <span class="tech-tag">OpenAPI 3.0</span>
-                            <span class="tech-tag">SQLite / Postgres</span>
-                        </div>
-                        <div class="card-preview-thumb">
-                            <img src="SwagerEditor/main screen.png" alt="SwaggerEditor Interface Preview" loading="lazy">
-                        </div>
+                        <p>Modern OpenAPI 3.0 editor built with React and the VS Code Monaco editor core. Features real-time AST linting, custom JavaScript rule creation, 6 documentation preview engines, and team role-based permissions.</p>
+                        <ul class="chips"><li>React 18</li><li>Monaco Editor</li><li>Express.js</li><li>OpenAPI 3.0</li><li>SQLite / Postgres</li></ul>
+                        <p class="card-meta">Open source ready</p>
+                        <a class="card-link" href="swaggereditor.html">Explore the SwaggerEditor deep dive <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
                     </div>
-                    <div class="card-footer-action">
-                        <a href="swaggereditor.html" class="card-link">
-                            <span>Explore SwaggerEditor deep dive</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <span style="font-size: 0.8rem; color: var(--text-subtle); font-family: var(--font-mono);">Open Source Ready</span>
+                    <div class="code-window" aria-hidden="true">
+                        <div class="code-bar"><i></i><i></i><i></i><span>openapi.yaml</span><b>Spec valid</b></div>
+<pre><code><span class="k">openapi</span>: <span class="s">"3.0.3"</span>
+<span class="k">info</span>:
+  <span class="k">title</span>: <span class="s">"Deviant Cloud API"</span>
+  <span class="k">version</span>: <span class="s">"2.4.0"</span>
+<span class="k">paths</span>:
+  <span class="k">/v1/workspaces</span>:
+    <span class="k">get</span>:
+      <span class="k">summary</span>: <span class="s">"List active environments"</span>
+      <span class="k">responses</span>:
+        <span class="n">200</span>: { <span class="k">$ref</span>: <span class="s">'#/components/schemas/Workspace'</span> }</code></pre>
                     </div>
-                </div>
+                </li>
 
-                <!-- Bento Card: Tech Radar -->
-                <div class="bento-card col-4">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge">
-                                <i class="fas fa-satellite-dish"></i>
-                            </div>
-                            <span class="card-status-pill">ENTERPRISE</span>
-                        </div>
-                        <h3>Tech Radar</h3>
-                        <p>
-                            Enterprise technology radar platform providing AI-powered insights, real-time WebSocket collaboration, and strategic quadrant analytics for software leadership.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">AI/ML Insights</span>
-                        </div>
-                    </div>
-                    <div class="card-footer-action">
-                        <a href="techradar.html" class="card-link">
-                            <span>View Radar Platform</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
+                <li class="card reveal" style="--hue: #7dd3fc">
+                    <p class="card-tag"><span class="dot"></span>Android TV app</p>
+                    <h3>IPTV Player Plus</h3>
+                    <p>Live TV and addons on Android TV. Everything in IPTV Player, plus addons for films and series, background trailers, skip intro and credits, next episode and a setup wizard you open on a laptop. Bring your own sources.</p>
+                    <ul class="chips"><li>Android TV</li><li>Kotlin</li><li>Compose for TV</li></ul>
+                    <a class="card-link" href="iptv-player-plus/">Explore IPTV Player Plus <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </li>
 
-                <!-- Bento Card: Bin Day (full width, newest product) -->
-                <div class="bento-card col-12">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge" style="background: rgba(52, 211, 153, 0.15); border-color: rgba(52, 211, 153, 0.3); color: #34d399;">
-                                <i class="fas fa-trash-can"></i>
-                            </div>
-                            <span class="card-status-pill live" style="background: rgba(52, 211, 153, 0.12); border-color: rgba(52, 211, 153, 0.3); color: #34d399;">● NEW • IOS APP</span>
-                        </div>
-                        <h3>Bin Day</h3>
-                        <p>
-                            Bin reminders for UK households. Shows which bins go out and when, in their real colours, from your council’s own dates, with an alarm that keeps nagging until the bins are out.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">iOS 17+</span>
-                            <span class="tech-tag">AlarmKit</span>
-                            <span class="tech-tag">WidgetKit</span>
-                            <span class="tech-tag">SwiftUI</span>
-                            <span class="tech-tag">FastAPI</span>
-                        </div>
-                        <div class="card-preview-thumb">
-                            <img src="assets/bin-day/01-home-bin-night.jpg" alt="Bin Day preview" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="card-footer-action">
-                        <a href="bin-day.html" class="card-link" style="color: #34d399;">
-                            <span>Explore App Showcase</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <span style="font-size: 0.8rem; color: var(--text-subtle); font-family: var(--font-mono);">Coming soon</span>
-                    </div>
-                </div>
+                <li class="card reveal" style="--hue: #f0abfc">
+                    <p class="card-tag"><span class="dot"></span>Enterprise</p>
+                    <h3>Tech Radar</h3>
+                    <p>Enterprise technology radar platform providing AI-powered insights, real-time WebSocket collaboration, and strategic quadrant analytics for software leadership.</p>
+                    <ul class="chips"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>AI/ML insights</li></ul>
+                    <a class="card-link" href="techradar.html">View the Radar platform <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </li>
 
-                <!-- Bento Card: Clothing Line -->
-                <div class="bento-card col-6">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge" style="background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.3); color: #38bdf8;">
-                                <i class="fas fa-sun"></i>
-                            </div>
-                            <span class="card-status-pill live" style="background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.3); color: #38bdf8;">● NEW • IOS COMPANION</span>
-                        </div>
-                        <h3>Clothing Line</h3>
-                        <p>
-                            Smart, hyper-local weather companion app designed specifically for line-drying laundry. Monitors real-time precipitation and sends proactive advance alerts (5 to 60 mins) before sudden rain falls.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">iOS 17+</span>
-                            <span class="tech-tag">Apple WeatherKit</span>
-                            <span class="tech-tag">WidgetKit</span>
-                            <span class="tech-tag">Watch Companion</span>
-                            <span class="tech-tag">SwiftUI</span>
-                        </div>
-                        <div class="card-preview-thumb">
-                            <img src="assets/my-washing-is-out/appstore_image0.png" alt="Clothing Line Preview" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="card-footer-action">
-                        <a href="my-washing-is-out.html" class="card-link" style="color: #38bdf8;">
-                            <span>Explore App Showcase</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <span style="font-size: 0.8rem; color: var(--text-subtle); font-family: var(--font-mono);">App Store Ready</span>
-                    </div>
-                </div>
+                <li class="card reveal" style="--hue: #6ee7b7">
+                    <p class="card-tag"><span class="dot"></span>New · iOS app</p>
+                    <h3>Bin Day</h3>
+                    <p>Bin reminders for UK households. Shows which bins go out and when, in their real colours, from your council’s own dates, with an alarm that keeps nagging until the bins are out.</p>
+                    <ul class="chips"><li>iOS 17+</li><li>AlarmKit</li><li>WidgetKit</li><li>SwiftUI</li><li>FastAPI</li></ul>
+                    <p class="card-meta">Coming soon</p>
+                    <a class="card-link" href="bin-day.html">Explore the Bin Day showcase <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </li>
 
-                <!-- Bento Card: AI Mind Map -->
-                <div class="bento-card col-6">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge">
-                                <i class="fas fa-brain"></i>
-                            </div>
-                            <span class="card-status-pill live">● LIVE PLATFORM</span>
-                        </div>
-                        <h3>AI Mind Map</h3>
-                        <p>
-                            Transforms complex prompts and concepts into interactive, force-directed visual mind maps in real time using OpenAI models and high-performance D3.js rendering.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">OpenAI API</span>
-                            <span class="tech-tag">D3.js</span>
-                            <span class="tech-tag">SVG Canvas</span>
-                        </div>
-                    </div>
-                    <div class="card-footer-action">
-                        <a href="aimindmap.html" class="card-link">
-                            <span>View Features</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="https://aimindmap.deviantdev.co.uk/" target="_blank" rel="noopener noreferrer" class="card-link" style="color: var(--accent-cyan);">
-                            <i class="fas fa-external-link-alt"></i>
-                        </a>
-                    </div>
-                </div>
+                <li class="card reveal" style="--hue: #93c5fd">
+                    <p class="card-tag"><span class="dot"></span>New · iOS companion</p>
+                    <h3>Clothing Line</h3>
+                    <p>Smart, hyper-local weather companion app designed specifically for line-drying laundry. Monitors real-time precipitation and sends proactive advance alerts (5 to 60 mins) before sudden rain falls.</p>
+                    <ul class="chips"><li>iOS 17+</li><li>Apple WeatherKit</li><li>WidgetKit</li><li>Watch companion</li><li>SwiftUI</li></ul>
+                    <p class="card-meta">App Store ready</p>
+                    <a class="card-link" href="my-washing-is-out.html">Explore the Clothing Line showcase <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </li>
 
-                <!-- Bento Card: DIY AI -->
-                <div class="bento-card col-4">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge">
-                                <i class="fas fa-hammer"></i>
-                            </div>
-                            <span class="card-status-pill ios">IOS APP</span>
-                        </div>
-                        <h3>DIY AI Assistant</h3>
-                        <p>
-                            Intelligent iOS home improvement companion featuring natural voice interaction, step-by-step repair guidance, project estimation, and diagnostic assistance.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">iOS Swift</span>
-                            <span class="tech-tag">Voice AI</span>
-                            <span class="tech-tag">CoreML</span>
-                            <span class="tech-tag">SwiftUI</span>
-                        </div>
+                <li class="card reveal" style="--hue: #c4b5fd">
+                    <p class="card-tag"><span class="dot"></span>Live platform</p>
+                    <h3>AI Mind Map</h3>
+                    <p>Transforms complex prompts and concepts into interactive, force-directed visual mind maps in real time using OpenAI models and high-performance D3.js rendering.</p>
+                    <ul class="chips"><li>React</li><li>OpenAI API</li><li>D3.js</li><li>SVG canvas</li></ul>
+                    <div class="card-links">
+                        <a class="card-link" href="aimindmap.html">AI Mind Map features <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                        <a class="card-link" href="https://aimindmap.deviantdev.co.uk/" target="_blank" rel="noopener noreferrer">Launch the app <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
                     </div>
-                    <div class="card-footer-action">
-                        <a href="diy-ai.html" class="card-link">
-                            <span>View iOS App</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
+                </li>
 
-                <!-- Bento Card: Clean It AI -->
-                <div class="bento-card col-4">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge">
-                                <i class="fas fa-broom"></i>
-                            </div>
-                            <span class="card-status-pill ios">IOS APP</span>
-                        </div>
-                        <h3>Clean It AI</h3>
-                        <p>
-                            AI-driven household maintenance scheduling assistant that curates customized recurring cleaning routines, checklists, and preventative home care advice.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">iOS Swift</span>
-                            <span class="tech-tag">Smart Scheduling</span>
-                            <span class="tech-tag">CoreData</span>
-                            <span class="tech-tag">Notifications</span>
-                        </div>
-                    </div>
-                    <div class="card-footer-action">
-                        <a href="clean-it-ai.html" class="card-link">
-                            <span>View iOS App</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
+                <li class="card reveal" style="--hue: #fdba74">
+                    <p class="card-tag"><span class="dot"></span>iOS app</p>
+                    <h3>DIY AI Assistant</h3>
+                    <p>Intelligent iOS home improvement companion featuring natural voice interaction, step-by-step repair guidance, project estimation, and diagnostic assistance.</p>
+                    <ul class="chips"><li>iOS Swift</li><li>Voice AI</li><li>CoreML</li><li>SwiftUI</li></ul>
+                    <a class="card-link" href="diy-ai.html">View the DIY AI Assistant app <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </li>
 
-                <!-- Bento Card: Shoe Shop Architecture Reference -->
-                <div class="bento-card col-4">
-                    <div>
-                        <div class="bento-card-top">
-                            <div class="card-icon-badge">
-                                <i class="fas fa-shopping-bag"></i>
-                            </div>
-                            <span class="card-status-pill">E-COMMERCE ARCHITECTURE</span>
-                        </div>
-                        <h3>Shoe Shop Platform</h3>
-                        <p>
-                            A robust modern e-commerce reference application featuring persistent shopping carts, JWT authentication, product catalog filtering, and transactional API workflows.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">MongoDB</span>
-                            <span class="tech-tag">JWT Auth</span>
-                        </div>
-                    </div>
-                    <div class="card-footer-action">
-                        <a href="shoeshop.html" class="card-link">
-                            <span>View Platform</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
+                <li class="card reveal" style="--hue: #5eead4">
+                    <p class="card-tag"><span class="dot"></span>iOS app</p>
+                    <h3>Clean It AI</h3>
+                    <p>AI-driven household maintenance scheduling assistant that curates customised recurring cleaning routines, checklists, and preventative home care advice.</p>
+                    <ul class="chips"><li>iOS Swift</li><li>Smart scheduling</li><li>CoreData</li><li>Notifications</li></ul>
+                    <a class="card-link" href="clean-it-ai.html">View the Clean It AI app <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </li>
+
+                <li class="card reveal" style="--hue: #fda4af">
+                    <p class="card-tag"><span class="dot"></span>E-commerce architecture</p>
+                    <h3>Shoe Shop Platform</h3>
+                    <p>A robust modern e-commerce reference application featuring persistent shopping carts, JWT authentication, product catalogue filtering, and transactional API workflows.</p>
+                    <ul class="chips"><li>React</li><li>Node.js</li><li>MongoDB</li><li>JWT auth</li></ul>
+                    <a class="card-link" href="shoeshop.html">View the Shoe Shop platform <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </li>
+            </ul>
         </section>
 
-        <!-- Engineering Capabilities & Pillars Section -->
-        <section id="capabilities" class="section-wrapper">
-            <div class="section-header">
-                <div class="pill-badge">
-                    <span>CORE DISCIPLINES</span>
-                </div>
-                <h2>Engineered with Precision</h2>
-                <p>
-                    From specialized browser-based IDEs to native mobile runtimes, our architecture principles emphasize speed, resilience, and developer joy.
-                </p>
-            </div>
-
-            <div class="pillars-grid">
-                <div class="pillar-card">
-                    <i class="fas fa-code-branch pillar-icon"></i>
-                    <h3>Developer Tooling &amp; Monaco</h3>
-                    <p>
-                        Designing high-performance in-browser editors with Monaco, Web Workers for non-blocking syntax validation, AST analysis, and custom linting logic.
-                    </p>
-                </div>
-                <div class="pillar-card">
-                    <i class="fas fa-robot pillar-icon"></i>
-                    <h3>AI Pipelines &amp; Workflows</h3>
-                    <p>
-                        Integrating modern LLM APIs, structured JSON schemas, multimodal image/audio reasoning, and force-directed graph generation into reactive applications.
-                    </p>
-                </div>
-                <div class="pillar-card">
-                    <i class="fab fa-apple pillar-icon"></i>
+        <!-- CAPABILITIES -->
+        <section id="capabilities" class="section caps" aria-labelledby="caps-title">
+            <header class="section-head reveal">
+                <p class="kicker">02 — Core disciplines</p>
+                <h2 id="caps-title">Engineered with precision</h2>
+                <p class="section-lead">From specialised browser-based IDEs to native mobile runtimes, our architecture principles emphasise speed, resilience, and developer joy.</p>
+            </header>
+            <ol class="caps-list">
+                <li class="cap reveal">
+                    <span class="cap-num" aria-hidden="true">01</span>
+                    <h3>Developer tooling &amp; Monaco</h3>
+                    <p>Designing high-performance in-browser editors with Monaco, Web Workers for non-blocking syntax validation, AST analysis, and custom linting logic.</p>
+                </li>
+                <li class="cap reveal">
+                    <span class="cap-num" aria-hidden="true">02</span>
+                    <h3>AI pipelines &amp; workflows</h3>
+                    <p>Integrating modern LLM APIs, structured JSON schemas, multimodal image/audio reasoning, and force-directed graph generation into reactive applications.</p>
+                </li>
+                <li class="cap reveal">
+                    <span class="cap-num" aria-hidden="true">03</span>
                     <h3>Native iOS &amp; Swift</h3>
-                    <p>
-                        Crafting fluid native iOS apps using SwiftUI, Combine, voice processing, and on-device storage for frictionless consumer utility.
-                    </p>
-                </div>
-                <div class="pillar-card">
-                    <i class="fas fa-shield-halved pillar-icon"></i>
+                    <p>Crafting fluid native iOS apps using SwiftUI, Combine, voice processing, and on-device storage for frictionless consumer utility.</p>
+                </li>
+                <li class="cap reveal">
+                    <span class="cap-num" aria-hidden="true">04</span>
                     <h3>Enterprise DX &amp; APIs</h3>
-                    <p>
-                        Implementing OAuth 2.0, SSO protocols (Azure AD/Okta), OpenAPI specifications, and clean microservices that scale effortlessly.
-                    </p>
-                </div>
+                    <p>Implementing OAuth 2.0, SSO protocols (Azure AD/Okta), OpenAPI specifications, and clean microservices that scale effortlessly.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section about" aria-labelledby="about-title">
+            <div class="about-copy reveal">
+                <p class="kicker">03 — Studio philosophy</p>
+                <h2 id="about-title">Software that dares to <em>deviate</em></h2>
+                <p>Deviant Dev is an independent engineering lab dedicated to building software that refuses to settle for generic templates or bloated architectures.</p>
+                <p>Whether building developer tooling used by thousands of API engineers or responsive mobile assistants powered by intelligence, our mission is straightforward: craft software that feels remarkably fast, intuitive, and enduring.</p>
+                <ul class="principles">
+                    <li>Zero-bloat dependencies with emphasis on native browser and OS capabilities.</li>
+                    <li>Opinionated ergonomics designed specifically for technical users and developers.</li>
+                    <li>Continuous innovation bridging generative AI with rock-solid data visualisation.</li>
+                </ul>
+            </div>
+            <div class="spec reveal" role="group" aria-label="Studio spec sheet">
+                <div class="spec-bar" aria-hidden="true"><i></i><i></i><i></i><span>studio.config</span></div>
+                <dl>
+                    <div><dt>STUDIO_ORIGIN</dt><dd>United Kingdom</dd></div>
+                    <div><dt>PRIMARY_FOCUS</dt><dd>DevTools &amp; AI applications</dd></div>
+                    <div><dt>CORE_LANGUAGES</dt><dd>TypeScript, Swift, Node.js</dd></div>
+                    <div><dt>STANDARDS</dt><dd>OpenAPI 3.0, W3C, WCAG 2.1</dd></div>
+                    <div><dt>DEPLOYMENT</dt><dd>GitHub Pages, Cloudflare, Docker</dd></div>
+                    <div><dt>STATUS</dt><dd><span class="pulse" aria-hidden="true"></span>Active · shipping new tools</dd></div>
+                </dl>
             </div>
         </section>
 
-        <!-- About Studio Section -->
-        <section id="about" class="section-wrapper">
-            <div class="about-studio">
-                <div class="about-inner">
-                    <div class="about-narrative">
-                        <div class="pill-badge">
-                            <span>STUDIO PHILOSOPHY</span>
-                        </div>
-                        <h2>Software That Dares to Deviate</h2>
-                        <p>
-                            Deviant Dev is an independent engineering lab dedicated to building software that refuses to settle for generic templates or bloated architectures.
-                        </p>
-                        <p>
-                            Whether building developer tooling used by thousands of API engineers or responsive mobile assistants powered by intelligence, our mission is straightforward: craft software that feels remarkably fast, intuitive, and enduring.
-                        </p>
-                        <ul class="philosophy-list">
-                            <li class="philosophy-item">
-                                <i class="fas fa-check-circle"></i>
-                                <span>Zero-bloat dependencies with emphasis on native browser and OS capabilities.</span>
-                            </li>
-                            <li class="philosophy-item">
-                                <i class="fas fa-check-circle"></i>
-                                <span>Opinionated ergonomics designed specifically for technical users and developers.</span>
-                            </li>
-                            <li class="philosophy-item">
-                                <i class="fas fa-check-circle"></i>
-                                <span>Continuous innovation bridging generative AI with rock-solid data visualization.</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="about-specs-card">
-                        <div class="spec-row">
-                            <span class="spec-key">STUDIO_ORIGIN</span>
-                            <span class="spec-val">United Kingdom</span>
-                        </div>
-                        <div class="spec-row">
-                            <span class="spec-key">PRIMARY_FOCUS</span>
-                            <span class="spec-val">DevTools &amp; AI Applications</span>
-                        </div>
-                        <div class="spec-row">
-                            <span class="spec-key">CORE_LANGUAGES</span>
-                            <span class="spec-val">TypeScript, Swift, Node.js</span>
-                        </div>
-                        <div class="spec-row">
-                            <span class="spec-key">STANDARDS</span>
-                            <span class="spec-val">OpenAPI 3.0, W3C, WCAG 2.1</span>
-                        </div>
-                        <div class="spec-row">
-                            <span class="spec-key">DEPLOYMENT</span>
-                            <span class="spec-val">GitHub Pages, Cloudflare, Docker</span>
-                        </div>
-                        <div class="spec-row">
-                            <span class="spec-key">STATUS</span>
-                            <span class="spec-val" style="color: #34d399;">Active • Shipping New Tools</span>
-                        </div>
-                    </div>
+        <!-- CONTACT -->
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+            <div class="contact-card reveal">
+                <svg class="contact-mark" aria-hidden="true"><use href="#mark"/></svg>
+                <p class="kicker">04 — Collaborate &amp; connect</p>
+                <h2 id="contact-title">Ready to build something extraordinary?</h2>
+                <p class="section-lead">Whether you are looking to integrate specialised developer tooling, deploy AI architectures, or explore open-source collaborations, let’s talk.</p>
+                <div class="contact-actions">
+                    <a class="btn btn-primary btn-lg" href="mailto:info@deviantdev.co.uk">info@deviantdev.co.uk</a>
+                    <button class="btn btn-ghost copy-email" type="button" data-email="info@deviantdev.co.uk"><svg aria-hidden="true"><use href="#i-copy"/></svg><span>Copy email</span></button>
                 </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
-        <section class="section-wrapper">
-            <div class="section-header">
-                <div class="pill-badge">
-                    <span>DEVELOPER FEEDBACK</span>
+                <div class="contact-social">
+                    <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub profile</a>
+                    <a href="https://linkedin.com/in/mjsagar" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
                 </div>
-                <h2>What Engineers &amp; Leaders Say</h2>
-                <p>Real feedback from engineers and teams leveraging Deviant Dev tools in their day-to-day workflows.</p>
-            </div>
-
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <p class="testimonial-quote">
-                        "The SwaggerEditor experience is exceptional. Monaco autocomplete combined with instant schema validation and multi-viewer previews cut our API design cycle in half."
-                    </p>
-                    <div class="author-wrapper">
-                        <div class="author-avatar">MC</div>
-                        <div class="author-info">
-                            <h4>Michael Chen</h4>
-                            <span>Lead API Architect</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-card">
-                    <p class="testimonial-quote">
-                        "AI Mind Map transformed how we conduct technical brainstorming. The prompt expansion into interactive D3 node trees makes complex system design instant."
-                    </p>
-                    <div class="author-wrapper">
-                        <div class="author-avatar">SJ</div>
-                        <div class="author-info">
-                            <h4>Sarah Jenkins</h4>
-                            <span>Product Lead</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-card">
-                    <p class="testimonial-quote">
-                        "Deviant Dev approaches software with a high standard of craft. You can tell every pixel, keyboard shortcut, and response latency was obsessively tuned."
-                    </p>
-                    <div class="author-wrapper">
-                        <div class="author-avatar">ER</div>
-                        <div class="author-info">
-                            <h4>Emily Rodriguez</h4>
-                            <span>VP of Engineering</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact & CTA Banner -->
-        <section id="contact" class="section-wrapper">
-            <div class="cta-banner">
-                <div class="pill-badge" style="background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.2);">
-                    <span>COLLABORATE &amp; CONNECT</span>
-                </div>
-                <h2>Ready to Build Something Extraordinary?</h2>
-                <p>
-                    Whether you are looking to integrate specialized developer tooling, deploy AI architectures, or explore open-source collaborations, let's talk.
-                </p>
-                <div class="contact-options">
-                    <button class="email-copy-btn" data-email="info@deviantdev.co.uk">
-                        <i class="far fa-copy"></i>
-                        <span>Copy info@deviantdev.co.uk</span>
-                    </button>
-                    <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="cta-button secondary">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub Profile</span>
-                    </a>
-                    <a href="https://linkedin.com/in/mjsagar" target="_blank" rel="noopener noreferrer" class="cta-button secondary">
-                        <i class="fab fa-linkedin"></i>
-                        <span>LinkedIn</span>
-                    </a>
-                </div>
+                <p class="sr-only" role="status" aria-live="polite" id="copy-status"></p>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-inner">
+    <footer class="site-footer">
+        <div class="footer-grid">
             <div class="footer-brand">
-                <div class="brand-wrapper" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-                    <img src="Dlogomin.png" alt="Deviant Dev Logo" class="logo">
-                    <div class="brand-title">Deviant Dev</div>
-                </div>
-                <p>
-                    Independent engineering studio building developer tools, AI applications, and native mobile software that challenge convention.
-                </p>
+                <a class="brand" href="#home"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-name">DeviantDev</span></a>
+                <p>Independent developer studio &amp; tooling lab, United Kingdom.</p>
             </div>
-
-            <div class="footer-col">
-                <h5>Products</h5>
+            <nav aria-label="Products">
+                <h2>Products</h2>
                 <ul>
+                    <li><a href="iptv-player-plus/">IPTV Player Plus</a></li>
                     <li><a href="bin-day.html">Bin Day</a></li>
                     <li><a href="my-washing-is-out.html">Clothing Line</a></li>
                     <li><a href="swaggereditor.html">SwaggerEditor</a></li>
@@ -724,45 +296,26 @@
                     <li><a href="clean-it-ai.html">Clean It AI</a></li>
                     <li><a href="shoeshop.html">Shoe Shop</a></li>
                 </ul>
-            </div>
-
-            <div class="footer-col">
-                <h5>Pages</h5>
+            </nav>
+            <nav aria-label="Studio">
+                <h2>Studio</h2>
                 <ul>
-                    <li><a href="#home">Home</a></li>
                     <li><a href="#products">Products</a></li>
                     <li><a href="#capabilities">Capabilities</a></li>
-                    <li><a href="#about">About Studio</a></li>
-                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="#about">About the studio</a></li>
+                    <li><a href="privacy-policy.html">Privacy policy</a></li>
                 </ul>
-            </div>
-
-            <div class="footer-col">
-                <h5>Connect</h5>
+            </nav>
+            <nav aria-label="Connect">
+                <h2>Connect</h2>
                 <ul>
                     <li><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                     <li><a href="https://linkedin.com/in/mjsagar" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="mailto:info@deviantdev.co.uk">Email Support</a></li>
+                    <li><a href="mailto:info@deviantdev.co.uk">Email support</a></li>
                 </ul>
-            </div>
+            </nav>
         </div>
-
-        <div class="footer-bottom">
-            <div>&copy; 2025 Deviant Dev. All rights reserved.</div>
-            <div class="social-links">
-                <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/mjsagar" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:info@deviantdev.co.uk" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
+        <p class="footer-legal">© <span id="year">2026</span> Deviant Dev. All rights reserved.</p>
     </footer>
-
-    <!-- Image Lightbox Modal Container -->
-    <div class="image-modal" role="dialog" aria-modal="true" aria-label="Image Preview">
-        <button class="modal-close" aria-label="Close Preview">&times;</button>
-        <img class="modal-content" src="" alt="Screenshot Full View">
-    </div>
-
-    <script src="script.js"></script>
 </body>
 </html>

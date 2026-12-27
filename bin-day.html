@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,7 +10,6 @@
     <meta property="og:image" content="https://deviantdev.co.uk/assets/bin-day/01-home-bin-night.jpg">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="assets/bin-day/app-icon.png">
-    <link rel="stylesheet" href="styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
     <style>
         .bin-accent { color: #34d399; }
@@ -34,56 +33,49 @@
         }
         .support-card a { color: #34d399; font-weight: 700; }
     </style>
+    <meta name="theme-color" content="#07080a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="product.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="module" src="home.js"></script>
+    <script src="subpage.js" defer></script>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <nav>
-            <div class="brand-wrapper" onclick="window.location.href='index.html'">
-                <img src="Dlogomin.png" alt="Deviant Dev Logo" class="logo">
-                <div class="brand-title">
-                    Deviant Dev
-                    <span class="brand-badge" style="background: rgba(52, 211, 153, 0.15); border-color: rgba(52, 211, 153, 0.35); color: #34d399;">IOS APP</span>
-                </div>
-            </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <div class="nav-links-wrapper">
-                <ul>
-                    <li><a href="index.html#home">Home</a></li>
-                    <li><a href="index.html#products">Products</a></li>
-                    <li><a href="#support">Support</a></li>
-                    <li><a href="bin-day-privacy.html">Privacy</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
-                </ul>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="mark" viewBox="0 0 100 100">
+                <path d="M0 0H100A100 100 0 0 1 0 100Z"/>
+                <path d="M100 100V64A36 36 0 0 0 64 100Z"/>
+            </symbol>
+        </defs>
+    </svg>
 
-                <div class="nav-actions">
-                    <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="btn-github-nav">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                </div>
-            </div>
-
-            <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
-                <span></span>
-                <span></span>
-                <span></span>
+    <header class="site-header">
+        <nav class="nav" aria-label="Main">
+            <a class="brand" href="./" aria-label="Deviant Dev home">
+                <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+                <span class="brand-name">DeviantDev</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="./#products">Products</a></li>
+                <li><a href="./#capabilities">Capabilities</a></li>
+                <li><a href="./#about">About</a></li>
+                <li><a href="./#contact">Contact</a></li>
+                <li class="nav-gh"><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+            </ul>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span>
             </button>
         </nav>
     </header>
 
-    <!-- Mobile Drawer -->
-    <div class="mobile-drawer">
-        <ul>
-            <li><a href="index.html#home">Home</a></li>
-            <li><a href="index.html#products">Products</a></li>
-            <li><a href="#support">Support</a></li>
-            <li><a href="bin-day-privacy.html">Privacy</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-    </div>
-
-    <main>
+    <main id="main">
         <!-- Product Hero -->
         <section class="product-hero" style="padding-top: 8rem;">
             <div class="hero-content">
@@ -363,54 +355,45 @@
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-inner">
+    <footer class="site-footer">
+        <div class="footer-grid">
             <div class="footer-brand">
-                <div class="brand-wrapper" onclick="window.location.href='index.html'">
-                    <img src="Dlogomin.png" alt="Deviant Dev Logo" class="logo">
-                    <div class="brand-title">Deviant Dev</div>
-                </div>
-                <p>
-                    Independent engineering studio building developer tools, AI applications, and native mobile software that challenge convention.
-                </p>
+                <a class="brand" href="./"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-name">DeviantDev</span></a>
+                <p>Independent developer studio &amp; tooling lab, United Kingdom.</p>
             </div>
-
-            <div class="footer-col">
-                <h5>Products</h5>
+            <nav aria-label="Products">
+                <h2>Products</h2>
                 <ul>
+                    <li><a href="iptv-player-plus/">IPTV Player Plus</a></li>
                     <li><a href="bin-day.html">Bin Day</a></li>
                     <li><a href="my-washing-is-out.html">Clothing Line</a></li>
                     <li><a href="swaggereditor.html">SwaggerEditor</a></li>
                     <li><a href="techradar.html">Tech Radar</a></li>
                     <li><a href="aimindmap.html">AI Mind Map</a></li>
+                    <li><a href="diy-ai.html">DIY AI Assistant</a></li>
+                    <li><a href="clean-it-ai.html">Clean It AI</a></li>
+                    <li><a href="shoeshop.html">Shoe Shop</a></li>
                 </ul>
-            </div>
-
-            <div class="footer-col">
-                <h5>Bin Day</h5>
+            </nav>
+            <nav aria-label="Studio">
+                <h2>Studio</h2>
                 <ul>
-                    <li><a href="#support">Support</a></li>
-                    <li><a href="bin-day-privacy.html">Privacy policy</a></li>
+                    <li><a href="./#products">Products</a></li>
+                    <li><a href="./#capabilities">Capabilities</a></li>
+                    <li><a href="./#about">About the studio</a></li>
+                    <li><a href="privacy-policy.html">Privacy policy</a></li>
                 </ul>
-            </div>
-
-            <div class="footer-col">
-                <h5>Connect</h5>
+            </nav>
+            <nav aria-label="Connect">
+                <h2>Connect</h2>
                 <ul>
                     <li><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    <li><a href="mailto:info@deviantdev.co.uk">Contact Studio</a></li>
+                    <li><a href="https://linkedin.com/in/mjsagar" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="mailto:info@deviantdev.co.uk">Email support</a></li>
                 </ul>
-            </div>
+            </nav>
         </div>
-
-        <div class="footer-bottom">
-            <div>&copy; 2026 Deviant Dev. All rights reserved.</div>
-            <div class="social-links">
-                <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="mailto:info@deviantdev.co.uk" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
+        <p class="footer-legal">© <span id="year">2026</span> Deviant Dev. All rights reserved.</p>
     </footer>
 
     <!-- Lightbox -->
@@ -419,6 +402,5 @@
         <img class="modal-content" src="" alt="Screenshot Preview">
     </div>
 
-    <script src="script.js"></script>
 </body>
 </html>

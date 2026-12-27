@@ -1,138 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IPTV Player Plus — Live TV and addons on Android TV</title>
     <meta name="description" content="IPTV Player Plus: everything in IPTV Player, plus Stremio and Nuvio-style addons for films and series, background trailers, skip intro and credits, next episode and a setup wizard you open on a laptop. Bring your own sources.">
-    <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
-    <link rel="stylesheet" href="../styles.css">
+    <meta name="theme-color" content="#07080a">
+    <link rel="icon" type="image/svg+xml" href="../iptv-player/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
-    <style>
-        .iptv-banner { display: block; width: min(560px, 100%); margin: 0 auto 2rem; border-radius: 18px; box-shadow: 0 20px 60px rgba(124, 92, 255, 0.25); }
-        .install-steps { max-width: 760px; margin: 0 auto; display: grid; gap: 1rem; }
-        .install-step { display: flex; gap: 1rem; align-items: flex-start; text-align: left; }
-        .install-step .num { flex: 0 0 2.25rem; height: 2.25rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: linear-gradient(135deg, #7C5CFF, #FF4D8D); color: #fff; }
-        .install-step code, .apk-meta code { word-break: break-all; padding: 0.1rem 0.4rem; border-radius: 6px; background: rgba(127, 127, 127, 0.15); }
-        .fire-os-6 { max-width: 760px; margin: 2.5rem auto 0; padding: 1.5rem 1.75rem; border-radius: 18px; text-align: left; background: rgba(127, 127, 127, 0.08); border: 1px solid rgba(127, 127, 127, 0.2); }
-        .fire-os-6 h3 { margin: 0 0 0.5rem; }
-        .fire-os-6 p { margin: 0 0 0.9rem; line-height: 1.6; }
-        .fire-os-6 code { word-break: break-all; padding: 0.1rem 0.4rem; border-radius: 6px; background: rgba(127, 127, 127, 0.15); }
-        .fire-os-6 .cta-button { display: inline-flex; margin-top: 0.25rem; }
-        .hero-alt { margin-top: 1rem; font-size: 0.95rem; opacity: 0.85; }
-        .hero-alt a, .spec-table small a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-        #fire-os-6 { scroll-margin-top: 100px; }
-        .apk-meta { max-width: 760px; margin: 2rem auto 0; font-size: 0.9rem; opacity: 0.8; text-align: center; line-height: 1.7; }
-        /* Screenshots */
-        .shots { max-width: 1100px; margin: 0 auto; }
-        .shot { margin: 0; cursor: zoom-in; }
-        .shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.08); background: #0b0d12; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); transition: transform 0.2s ease, box-shadow 0.2s ease; }
-        .shot:hover img, .shot:focus-visible img { transform: translateY(-3px); box-shadow: 0 24px 60px rgba(124, 92, 255, 0.28); }
-        .shot:focus-visible { outline: none; }
-        .shot figcaption { margin-top: 0.7rem; font-size: 0.95rem; color: var(--text-muted, #94a3b8); line-height: 1.5; }
-        .shot figcaption strong { color: var(--text-main, #f8fafc); font-weight: 600; }
-        .shot-main { margin-bottom: 1.75rem; }
-        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
-        .shots-note { text-align: center; font-size: 0.85rem; color: var(--text-subtle, #64748b); margin-top: 1.5rem; }
-        .lightbox { position: fixed; inset: 0; background: rgba(5, 7, 12, 0.92); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 1000; cursor: zoom-out; }
-        .lightbox.open { display: flex; }
-        .lightbox img { max-width: min(1600px, 100%); max-height: 88vh; border-radius: 12px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }
-        .lightbox p { position: absolute; bottom: 18px; left: 16px; right: 16px; text-align: center; color: #e2e8f0; font-size: 0.95rem; margin: 0; }
-        .not-provider { max-width: 760px; margin: 1.5rem auto 0; padding: 1rem 1.25rem; border-radius: 14px; border: 1px solid rgba(251, 191, 36, 0.45); background: rgba(251, 191, 36, 0.08); text-align: left; font-size: 0.95rem; line-height: 1.6; }
-        .not-provider strong { display: block; margin-bottom: 0.25rem; font-size: 1.02rem; }
-        .shots-note.not-provider-note { max-width: 760px; margin-left: auto; margin-right: auto; }
-        /* System requirements */
-        .spec-wrap { max-width: 900px; margin: 0 auto; }
-        .spec-table { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; overflow: hidden; text-align: left; font-size: 0.95rem; }
-        .spec-table th, .spec-table td { padding: 0.85rem 1rem; vertical-align: top; border-bottom: 1px solid rgba(255, 255, 255, 0.06); line-height: 1.5; }
-        .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: 0; }
-        .spec-table thead th { background: rgba(124, 92, 255, 0.12); font-weight: 600; color: var(--text-main, #f8fafc); }
-        .spec-table tbody th { font-weight: 600; color: var(--text-main, #f8fafc); white-space: nowrap; }
-        .spec-table td { color: var(--text-muted, #94a3b8); }
-        .spec-table small { display: block; opacity: 0.8; margin-top: 0.2rem; }
-        .spec-devices { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.5rem; text-align: left; }
-        .spec-devices .feature-card h3 { margin-bottom: 0.4rem; }
-        .spec-note { text-align: center; font-size: 0.85rem; color: var(--text-subtle, #64748b); margin-top: 1.5rem; line-height: 1.6; }
-        @media (max-width: 640px) {
-            .spec-table thead { display: none; }
-            .spec-table, .spec-table tbody, .spec-table tr, .spec-table th, .spec-table td { display: block; width: 100%; }
-            .spec-table tr { border-bottom: 1px solid rgba(255, 255, 255, 0.08); padding: 0.4rem 0; }
-            .spec-table tbody th { border: 0; padding-bottom: 0.2rem; }
-            .spec-table td { border: 0; padding-top: 0.2rem; padding-bottom: 0.4rem; }
-            .spec-table td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--text-main, #f8fafc); }
-        }
-    </style>
+    <link rel="stylesheet" href="../home.css">
+    <link rel="stylesheet" href="../product.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="module" src="../home.js"></script>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <nav>
-            <div class="brand-wrapper" onclick="window.location.href='../index.html'">
-                <img src="../Dlogomin.png" alt="Deviant Dev Logo" class="logo">
-                <div class="brand-title">
-                    Deviant Dev
-                    <span class="brand-badge">ANDROID TV</span>
-                </div>
-            </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <div class="nav-links-wrapper">
-                <ul>
-                    <li><a href="../index.html#home">Home</a></li>
-                    <li><a href="../index.html#products">Products</a></li>
-                    <li><a href="../index.html#capabilities">Capabilities</a></li>
-                    <li><a href="../index.html#about">About</a></li>
-                    <li><a href="../index.html#contact">Contact</a></li>
-                </ul>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="mark" viewBox="0 0 100 100">
+                <path d="M0 0H100A100 100 0 0 1 0 100Z"/>
+                <path d="M100 100V64A36 36 0 0 0 64 100Z"/>
+            </symbol>
+        </defs>
+    </svg>
 
-                <div class="nav-actions">
-                    <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="btn-github-nav">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                </div>
-            </div>
-
-            <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
-                <span></span>
-                <span></span>
-                <span></span>
+    <header class="site-header">
+        <nav class="nav" aria-label="Main">
+            <a class="brand" href="../" aria-label="Deviant Dev home">
+                <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+                <span class="brand-name">DeviantDev</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../#products">Products</a></li>
+                <li><a href="../#capabilities">Capabilities</a></li>
+                <li><a href="../#about">About</a></li>
+                <li><a href="../#contact">Contact</a></li>
+                <li class="nav-gh"><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+            </ul>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span>
             </button>
         </nav>
     </header>
 
-    <!-- Mobile Drawer -->
-    <div class="mobile-drawer">
-        <ul>
-            <li><a href="../index.html#home">Home</a></li>
-            <li><a href="../index.html#products">Products</a></li>
-            <li><a href="../index.html#capabilities">Capabilities</a></li>
-            <li><a href="../index.html#about">About</a></li>
-            <li><a href="../index.html#contact">Contact</a></li>
-            <li><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a></li>
-        </ul>
-    </div>
-
-    <main>
+    <main id="main">
         <!-- Product Hero -->
-        <section class="product-hero">
-            <div class="hero-content">
-                <img class="iptv-banner" src="../iptv-player/logo-banner.svg" alt="IPTV Player">
-                <div class="pill-badge">
-                    <span class="dot"></span>
-                    <span>ANDROID TV • GOOGLE TV • EARLY PREVIEW</span>
+        <section class="p-hero" aria-labelledby="p-title">
+            <div class="p-hero-copy">
+                <div class="p-app">
+                    <img src="../iptv-player/logo-mark.svg" alt="" width="52" height="52">
+                    <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Android TV · Google TV · Early preview</p>
                 </div>
-                <h1>IPTV Player Plus</h1>
-                <p>
-                    Everything in IPTV Player, plus films and series from Stremio-style addons, in one app. Trailers play behind the details, intros and credits can be skipped, series carry on by themselves, and a setup wizard on your laptop gets it all going. Use it with an IPTV provider, with addons, or both.
-                </p>
-                <div class="cta-buttons">
-                    <a href="iptv-player-plus.apk" class="cta-button primary" download>
-                        <i class="fab fa-android"></i>
+                <h1 id="p-title">IPTV Player <span class="accent">Plus</span></h1>
+                <p class="hero-lead">Everything in IPTV Player, plus films and series from Stremio-style addons, in one app. Trailers play behind the details, intros and credits can be skipped, series carry on by themselves, and a setup wizard on your laptop gets it all going. Use it with an IPTV provider, with addons, or both.</p>
+                <div class="hero-ctas">
+                    <a href="iptv-player-plus.apk" class="btn btn-primary" download>
+                        <i class="fab fa-android" aria-hidden="true"></i>
                         <span>Download APK (v0.6.29, 13.5 MB)</span>
                     </a>
-                    <a href="#install" class="cta-button secondary">
+                    <a href="#install" class="btn btn-ghost">
                         <span>How to install</span>
-                        <i class="fas fa-arrow-down"></i>
+                        <i class="fas fa-arrow-down" aria-hidden="true"></i>
                     </a>
                 </div>
                 <div class="not-provider" role="note">
@@ -141,6 +73,9 @@
                 </div>
                 <p class="hero-alt">Fire TV Stick 4K from 2018, or another Fire OS 6 device? <a href="#fire-os-6">Get the Fire OS 6 version</a>.</p>
             </div>
+            <div class="p-hero-tv" aria-hidden="true">
+                <div class="tv"><img src="screens/plus-home-rows.jpg?v=20261223" width="1600" height="900" alt=""></div>
+            </div>
         </section>
 
         <!-- What's new -->
@@ -148,7 +83,7 @@
             <div class="container">
                 <div class="section-header">
                     <div class="pill-badge"><span>NEW</span></div>
-                    <h2>Sport, Your Teams, and a Light Look</h2>
+                    <h2>Sport, your teams, and a light look</h2>
                     <p>Fixtures and live scores with the channel showing each game, the teams you follow first, and a new light appearance. Taken on an Android TV at 1080p.</p>
                 </div>
                 <div class="shots">
@@ -180,7 +115,7 @@
             <div class="container">
                 <div class="section-header">
                     <div class="pill-badge"><span>SCREENSHOTS</span></div>
-                    <h2>Films and Series, Done Properly</h2>
+                    <h2>Films and series, done properly</h2>
                     <p>Taken on an Android TV at 1080p and a laptop browser. Select any picture to see it full size.</p>
                 </div>
                 <div class="shots">
@@ -208,7 +143,7 @@
             <div class="container">
                 <div class="section-header">
                     <div class="pill-badge"><span>ON AN NVIDIA SHIELD</span></div>
-                    <h2>Every Screen, on a Real TV</h2>
+                    <h2>Every screen, on a real TV</h2>
                     <p>Taken straight from an NVIDIA Shield TV at 1080p, as you'd see it with the remote. Select any picture to see it full size.</p>
                 </div>
                 <div class="shots">
@@ -288,7 +223,7 @@
             <div class="container">
                 <div class="section-header">
                     <div class="pill-badge"><span>ALL IN ONE</span></div>
-                    <h2>Live TV and Addons, Together</h2>
+                    <h2>Live TV and addons, together</h2>
                     <p>A player only: it ships no channels, streams or addons. You bring your provider and the addons you choose.</p>
                 </div>
 
@@ -407,7 +342,7 @@
             <div class="container">
                 <div class="section-header">
                     <div class="pill-badge"><span>REQUIREMENTS</span></div>
-                    <h2>Will It Run on My TV?</h2>
+                    <h2>Will it run on my TV?</h2>
                     <p>Almost certainly. IPTV Player Plus is light: video is decoded by your TV's own video chip, and even with a 15,000-channel provider the app stays under 210 MB of memory.</p>
                 </div>
 
@@ -454,7 +389,7 @@
             <div class="container">
                 <div class="section-header">
                     <div class="pill-badge"><span>INSTALL</span></div>
-                    <h2>Install on Your TV</h2>
+                    <h2>Install on your TV</h2>
                     <p>Not on the Play Store yet, so it's installed ("sideloaded") as an APK. It installs alongside IPTV Player, not over it.</p>
                 </div>
 
@@ -486,7 +421,7 @@
                     <p>The first Fire TV Stick 4K, from 2018, stays on Fire OS 6 (Android 7.1), which can't install the main APK: it says "There was a problem parsing the package". Use this version instead. It's the same app, with the same features and updates.</p>
                     <p>In Downloader, enter <code>https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk</code>, then choose Install. Updates come to you as usual.</p>
                     <p>One difference: reminders and recordings may not show a notification on Fire OS 6. Reminders still appear in the app.</p>
-                    <a href="iptv-player-plus-fireos6.apk" class="cta-button secondary" download>
+                    <a href="iptv-player-plus-fireos6.apk" class="btn btn-ghost" download>
                         <i class="fab fa-android"></i>
                         <span>Download for Fire OS 6 (v0.6.29-fireos6, 13.7 MB)</span>
                     </a>
@@ -505,16 +440,12 @@
         <section class="live-demo">
             <div class="container">
                 <div class="demo-card">
-                    <div class="demo-icon">
-                        <i class="fab fa-android"></i>
-                    </div>
+                    <div class="demo-icon" aria-hidden="true"><i class="fab fa-android"></i></div>
                     <div class="demo-content">
-                        <h3>One App for Live TV, Films and Series</h3>
-                        <p>
-                            Download the APK and bring your provider and your addons together on the big screen.
-                        </p>
-                        <a href="iptv-player-plus.apk" class="demo-link" download>
-                            <i class="fas fa-download"></i>
+                        <h3>One app for live TV, films and series</h3>
+                        <p>Download the APK and bring your provider and your addons together on the big screen.</p>
+                        <a href="iptv-player-plus.apk" class="btn btn-primary btn-lg" download>
+                            <i class="fas fa-download" aria-hidden="true"></i>
                             <span>Download IPTV Player Plus</span>
                         </a>
                     </div>
@@ -523,60 +454,46 @@
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-inner">
+    <footer class="site-footer">
+        <div class="footer-grid">
             <div class="footer-brand">
-                <div class="brand-wrapper" onclick="window.location.href='../index.html'">
-                    <img src="../Dlogomin.png" alt="Deviant Dev Logo" class="logo">
-                    <div class="brand-title">Deviant Dev</div>
-                </div>
-                <p>
-                    Independent engineering studio building developer tools, AI applications, and native mobile software that challenge convention.
-                </p>
+                <a class="brand" href="../"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-name">DeviantDev</span></a>
+                <p>Independent developer studio &amp; tooling lab, United Kingdom.</p>
             </div>
-
-            <div class="footer-col">
-                <h5>Products</h5>
+            <nav aria-label="Products">
+                <h2>Products</h2>
                 <ul>
+                    <li><a href="./">IPTV Player Plus</a></li>
+                    <li><a href="../iptv-player/">IPTV Player</a></li>
+                    <li><a href="../bin-day.html">Bin Day</a></li>
                     <li><a href="../my-washing-is-out.html">Clothing Line</a></li>
                     <li><a href="../swaggereditor.html">SwaggerEditor</a></li>
                     <li><a href="../techradar.html">Tech Radar</a></li>
                     <li><a href="../aimindmap.html">AI Mind Map</a></li>
                     <li><a href="../diy-ai.html">DIY AI Assistant</a></li>
                     <li><a href="../clean-it-ai.html">Clean It AI</a></li>
-                    <li><a href="./">IPTV Player</a></li>
+                    <li><a href="../shoeshop.html">Shoe Shop</a></li>
                 </ul>
-            </div>
-
-            <div class="footer-col">
-                <h5>Navigation</h5>
+            </nav>
+            <nav aria-label="Studio">
+                <h2>Studio</h2>
                 <ul>
-                    <li><a href="../index.html#home">Home</a></li>
-                    <li><a href="../index.html#products">Products</a></li>
-                    <li><a href="../index.html#capabilities">Capabilities</a></li>
-                    <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="../#products">Products</a></li>
+                    <li><a href="../#capabilities">Capabilities</a></li>
+                    <li><a href="../#about">About the studio</a></li>
+                    <li><a href="../privacy-policy.html">Privacy policy</a></li>
                 </ul>
-            </div>
-
-            <div class="footer-col">
-                <h5>Connect</h5>
+            </nav>
+            <nav aria-label="Connect">
+                <h2>Connect</h2>
                 <ul>
                     <li><a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                     <li><a href="https://linkedin.com/in/mjsagar" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="mailto:info@deviantdev.co.uk">Contact Studio</a></li>
+                    <li><a href="mailto:info@deviantdev.co.uk">Email support</a></li>
                 </ul>
-            </div>
+            </nav>
         </div>
-
-        <div class="footer-bottom">
-            <div>&copy; 2026 Deviant Dev. All rights reserved.</div>
-            <div class="social-links">
-                <a href="https://github.com/mjsagar" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/mjsagar" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:info@deviantdev.co.uk" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
+        <p class="footer-legal">© <span id="year">2026</span> Deviant Dev. All rights reserved.</p>
     </footer>
 
     <div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><img alt=""><p></p></div>
@@ -602,6 +519,5 @@
             document.addEventListener('keydown', function (e) { if (box.classList.contains('open') && (e.key === 'Escape' || e.key === 'Enter')) close(); });
         })();
     </script>
-    <script src="../script.js"></script>
 </body>
 </html>
