@@ -1,9 +1,9 @@
 {
-  "versionCode": 91,
-  "versionName": "0.6.33",
+  "versionCode": 92,
+  "versionName": "0.6.34",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "cef5eed67799645ea6c244535561f58548def679bd3a0d74eb9132d11f7555a5",
-  "notes": "Stability: a failed refresh no longer wipes your films and series; background errors, a damaged settings file or a bad addon no longer crash Plus; big catalogues use far less memory. Live TV: pause keeps its place more often, sound with no picture now says so, and Try again tunes the right channel. Films: an episode isn't marked watched by mistake, and a stream that stops early says so. Recordings keep the TV awake and carry on if the NAS blinks.",
+  "sha256": "f49eb38a2dc97b1e0cd51128851dc5782f09c3f50fb5adbbd8ff110e57073448",
+  "notes": "Live TV: a channel that freezes reconnects within seconds, using one connection instead of two, and moves on to a backup sooner. Films: a dropped connection carries on where it was, and a slow stream offers a way out. Addons that can't be reached are named, with Look again. Plus catches up by itself when Wi-Fi returns. Recordings carry on if Android closes Plus. Guide updates are lighter and more forgiving, and the phone remote stays reachable.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "cd5103ae7102496afe68bb3965fba0c6de6373797d9c8120ddbf606e7e1edda7"
+  "sha256FireOs6": "c4fb2e127d773f7ceff3379cb22f04da122fa4e77dc9344beeee712e08991286"
 }
