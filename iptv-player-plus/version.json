@@ -1,9 +1,9 @@
 {
-  "versionCode": 87,
-  "versionName": "0.6.29",
+  "versionCode": 88,
+  "versionName": "0.6.30",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "a8cecf73373a79ac7d40d381681d6a6f35f1e0c70630de5848de544067b283c3",
-  "notes": "Live TV: channels carrying teletext subtitles (page 888, used by most UK channels) or captions now offer them under Subtitles, and the choice stays on when you change channel or pause. Films: debrid streams (TorBox, Real-Debrid) go straight to the service's server after the first request, so jumps and reconnects are quicker, and the Playback log names the server and its speed. Security and bug fixes: logins only sent to their own server, parental lock and stream hardening.",
+  "sha256": "a46887ef58f362a2ffb5c86648391f4ddddb7a4ea29b120cf7f17d5a57fdd1ab",
+  "notes": "Faster channel switching, smoother hand-off when a scheduled recording starts on the channel you are watching, and under-the-bonnet reliability improvements.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "bcf9013c2d1f089e107af1d03c44f61a65692b92fd6dbcede41a5b2904813fce"
+  "sha256FireOs6": "8a8199326ea61ca0c62873b7a1e385f9b60fa84ad476843e7d209713c82596e7"
 }
