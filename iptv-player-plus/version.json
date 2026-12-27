@@ -1,9 +1,9 @@
 {
-  "versionCode": 90,
-  "versionName": "0.6.32",
+  "versionCode": 91,
+  "versionName": "0.6.33",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "3c08914624d2fcc01705ce066d6d954dae6a27ca632476323f962ccd3af83b20",
-  "notes": "Films: the picture check added in 0.6.31 no longer stops films the TV can play (such as 4K files slightly beyond the decoder's stated limits). The message now has Play anyway.",
+  "sha256": "cef5eed67799645ea6c244535561f58548def679bd3a0d74eb9132d11f7555a5",
+  "notes": "Stability: a failed refresh no longer wipes your films and series; background errors, a damaged settings file or a bad addon no longer crash Plus; big catalogues use far less memory. Live TV: pause keeps its place more often, sound with no picture now says so, and Try again tunes the right channel. Films: an episode isn't marked watched by mistake, and a stream that stops early says so. Recordings keep the TV awake and carry on if the NAS blinks.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "c78e4c9ed8ea0857d43b5a9e5f1b48469b5b0fc680a547c65aa8c227c36aa239"
+  "sha256FireOs6": "cd5103ae7102496afe68bb3965fba0c6de6373797d9c8120ddbf606e7e1edda7"
 }
