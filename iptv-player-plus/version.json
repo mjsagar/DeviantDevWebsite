@@ -1,9 +1,9 @@
 {
-  "versionCode": 89,
-  "versionName": "0.6.31",
+  "versionCode": 90,
+  "versionName": "0.6.32",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "2aea73e16bd38d3a721210e686a124bf18cdcac351809f833d1a424b8bc34747",
-  "notes": "Films: when a copy's picture can't be decoded on this TV (such as Dolby Vision profile 5 on a Shield), the film pauses and says so, instead of playing the sound over a black screen. Change stream is offered. The stream picker marks DV-only copies, warns on TVs without a Dolby Vision decoder, and ranks other copies of the same resolution first there.",
+  "sha256": "3c08914624d2fcc01705ce066d6d954dae6a27ca632476323f962ccd3af83b20",
+  "notes": "Films: the picture check added in 0.6.31 no longer stops films the TV can play (such as 4K files slightly beyond the decoder's stated limits). The message now has Play anyway.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "8be77533df56fcce8a98477fe793b0680c52bd11fceb6bc3407c2b76cd4805b3"
+  "sha256FireOs6": "c78e4c9ed8ea0857d43b5a9e5f1b48469b5b0fc680a547c65aa8c227c36aa239"
 }
