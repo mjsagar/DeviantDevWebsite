@@ -1,9 +1,9 @@
 {
-  "versionCode": 88,
-  "versionName": "0.6.30",
+  "versionCode": 89,
+  "versionName": "0.6.31",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "a46887ef58f362a2ffb5c86648391f4ddddb7a4ea29b120cf7f17d5a57fdd1ab",
-  "notes": "Faster channel switching, smoother hand-off when a scheduled recording starts on the channel you are watching, and under-the-bonnet reliability improvements.",
+  "sha256": "2aea73e16bd38d3a721210e686a124bf18cdcac351809f833d1a424b8bc34747",
+  "notes": "Films: when a copy's picture can't be decoded on this TV (such as Dolby Vision profile 5 on a Shield), the film pauses and says so, instead of playing the sound over a black screen. Change stream is offered. The stream picker marks DV-only copies, warns on TVs without a Dolby Vision decoder, and ranks other copies of the same resolution first there.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "8a8199326ea61ca0c62873b7a1e385f9b60fa84ad476843e7d209713c82596e7"
+  "sha256FireOs6": "8be77533df56fcce8a98477fe793b0680c52bd11fceb6bc3407c2b76cd4805b3"
 }
