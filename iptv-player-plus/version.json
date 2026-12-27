@@ -1,9 +1,9 @@
 {
-  "versionCode": 92,
-  "versionName": "0.6.34",
+  "versionCode": 93,
+  "versionName": "0.6.35",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "f49eb38a2dc97b1e0cd51128851dc5782f09c3f50fb5adbbd8ff110e57073448",
-  "notes": "Live TV: a channel that freezes reconnects within seconds, using one connection instead of two, and moves on to a backup sooner. Films: a dropped connection carries on where it was, and a slow stream offers a way out. Addons that can't be reached are named, with Look again. Plus catches up by itself when Wi-Fi returns. Recordings carry on if Android closes Plus. Guide updates are lighter and more forgiving, and the phone remote stays reachable.",
+  "sha256": "3bfa9d9f66f732fbbf59eedbe598044eabf6402d154f9436fcd381dedcea08d6",
+  "notes": "Your favourites, hidden channels, names, recordings and places in films now stay when your IPTV login or your provider's links change, and Settings \u2192 Sources & channels has Change login. Films and series match each TV's screen, so a 1080p TV no longer picks 4K copies when there's another. Plus takes less memory on Fire TVs and other small devices.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "c4fb2e127d773f7ceff3379cb22f04da122fa4e77dc9344beeee712e08991286"
+  "sha256FireOs6": "bb3f4c1f47aee5a77a4847af5ebef53b43828954fb1dd3774e31615fac44d749"
 }
