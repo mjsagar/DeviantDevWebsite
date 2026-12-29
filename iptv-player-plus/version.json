@@ -1,9 +1,9 @@
 {
-  "versionCode": 95,
-  "versionName": "0.6.37",
+  "versionCode": 96,
+  "versionName": "0.6.38",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "c4792b9ff814a9ed28c6c552e693a7ac1184e940e2b8d1aaa8ec9f8e4e4102dd",
-  "notes": "When a film or episode's stream is slow or unavailable, the message now counts down five seconds and tries another copy, unless you choose your own. The next episode's stream is checked before this one ends. Also new: watch up to four channels at once with multi-view, keep a channel or film playing in a corner when you press Home (on TVs that support it), and see your favourite channels on the TV's home screen.",
+  "sha256": "adb03768b2683169408289c22252d94c96aa09dd201daca2a1e6e3ac07149d09",
+  "notes": "Fixes a fault in 0.6.37 where, with Live rewind on, a channel's picture stopped for about 20 seconds soon after you tuned to it, and rewind didn't start. Also fixes a freeze of about 8 seconds shortly after rewind started. When Live rewind runs out of room it now lets go of the oldest part instead of starting again, and never the part you're watching or paused on.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "cd94b45dbaa096f0acb4b18e575ffdd3e20094c7deb5d9d29a07c77375bc3b28"
+  "sha256FireOs6": "8cd2d8e6e7cfd89890c2ac1a5724a9d60182c8390be6502f9a042b0c5efe9495"
 }
