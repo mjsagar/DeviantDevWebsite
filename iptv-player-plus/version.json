@@ -1,9 +1,9 @@
 {
-  "versionCode": 96,
-  "versionName": "0.6.38",
+  "versionCode": 97,
+  "versionName": "0.6.39",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "adb03768b2683169408289c22252d94c96aa09dd201daca2a1e6e3ac07149d09",
-  "notes": "Fixes a fault in 0.6.37 where, with Live rewind on, a channel's picture stopped for about 20 seconds soon after you tuned to it, and rewind didn't start. Also fixes a freeze of about 8 seconds shortly after rewind started. When Live rewind runs out of room it now lets go of the oldest part instead of starting again, and never the part you're watching or paused on.",
+  "sha256": "70a3eb94d2f575850214cbc91ec5bf082dc6ede7712ae9ca9eb4a09bf3698ede",
+  "notes": "Choose a stream always has one highlighted, so you can change stream mid-film. Channel lists and guides update one at a time and save much faster. The playback log can be copied from your phone and survives Plus being closed.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "8cd2d8e6e7cfd89890c2ac1a5724a9d60182c8390be6502f9a042b0c5efe9495"
+  "sha256FireOs6": "ead17b2b85b1cd5b4fd183d25dfca75478314b19e2f07fd4fd82648e863d5f5e"
 }
