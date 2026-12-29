@@ -1,9 +1,9 @@
 {
-  "versionCode": 94,
-  "versionName": "0.6.36",
+  "versionCode": 95,
+  "versionName": "0.6.37",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "9868587e9e6cc38e5e771e92a6b00b5b3ebfc6f34662d978fe3c197410ab30d9",
-  "notes": "Series in My list now show a tag, like \"2 new\", when there are new episodes you haven't watched. Specials aren't counted. On your provider's series, specials now come after the seasons, so Play starts with the first real episode.",
+  "sha256": "c4792b9ff814a9ed28c6c552e693a7ac1184e940e2b8d1aaa8ec9f8e4e4102dd",
+  "notes": "When a film or episode's stream is slow or unavailable, the message now counts down five seconds and tries another copy, unless you choose your own. The next episode's stream is checked before this one ends. Also new: watch up to four channels at once with multi-view, keep a channel or film playing in a corner when you press Home (on TVs that support it), and see your favourite channels on the TV's home screen.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "63b9b2f66368245f00b75d6ba8cc5c0a643d47092f245a305d2ba579f4574ab2"
+  "sha256FireOs6": "cd94b45dbaa096f0acb4b18e575ffdd3e20094c7deb5d9d29a07c77375bc3b28"
 }
