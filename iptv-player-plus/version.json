@@ -1,9 +1,9 @@
 {
-  "versionCode": 97,
-  "versionName": "0.6.39",
+  "versionCode": 99,
+  "versionName": "0.6.41",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "70a3eb94d2f575850214cbc91ec5bf082dc6ede7712ae9ca9eb4a09bf3698ede",
-  "notes": "Choose a stream always has one highlighted, so you can change stream mid-film. Channel lists and guides update one at a time and save much faster. The playback log can be copied from your phone and survives Plus being closed.",
+  "sha256": "c6fd7951dc8018d6659d008ebcf3efd96376c09cf1247cb7677c66699c17f7bf",
+  "notes": "The long freeze when a recording starts is gone. Leaving Plus takes a second press of Back. Channels that send sound separately record in their best quality and can be watched while they record. Trailers and sound decoding now use Plus's own parts.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "ead17b2b85b1cd5b4fd183d25dfca75478314b19e2f07fd4fd82648e863d5f5e"
+  "sha256FireOs6": "c7e646fa7f85a433fc6c2405f365c748f8a3216d061df025417216d365d8685d"
 }
