@@ -1,9 +1,9 @@
 {
-  "versionCode": 99,
-  "versionName": "0.6.41",
+  "versionCode": 100,
+  "versionName": "0.6.42",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "c6fd7951dc8018d6659d008ebcf3efd96376c09cf1247cb7677c66699c17f7bf",
-  "notes": "The long freeze when a recording starts is gone. Leaving Plus takes a second press of Back. Channels that send sound separately record in their best quality and can be watched while they record. Trailers and sound decoding now use Plus's own parts.",
+  "sha256": "a3ced3f262860a88019ce6dfde3ad18b7b2599c88cadf3ff7195eabee984087c",
+  "notes": "Live TV is steadier: a channel no longer stutters or freezes when its feed breaks and comes back, the picture no longer pauses when live rewind or a recording starts on most channels, and opening a channel from Home no longer gives sound without a picture.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "c7e646fa7f85a433fc6c2405f365c748f8a3216d061df025417216d365d8685d"
+  "sha256FireOs6": "1b718980c4bdeaf4e78b73866a2525b6d4893b2dcce1acb9792223583377d688"
 }
