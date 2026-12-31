@@ -1,9 +1,9 @@
 {
-  "versionCode": 100,
-  "versionName": "0.6.42",
+  "versionCode": 101,
+  "versionName": "0.6.43",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "a3ced3f262860a88019ce6dfde3ad18b7b2599c88cadf3ff7195eabee984087c",
-  "notes": "Live TV is steadier: a channel no longer stutters or freezes when its feed breaks and comes back, the picture no longer pauses when live rewind or a recording starts on most channels, and opening a channel from Home no longer gives sound without a picture.",
+  "sha256": "ff8099c97cba58672505d086afe3784104c2debaa85596f8ca248d790b493837",
+  "notes": "New episode counts are right for a series you've started. Live TV recovers better when a channel drops out, and the picture no longer pauses when live rewind or a recording starts on slower channels. The guide opens on what's on now. Plus many fixes to the highlight, the Back button, pictures and recordings.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "1b718980c4bdeaf4e78b73866a2525b6d4893b2dcce1acb9792223583377d688"
+  "sha256FireOs6": "24150e973f0ef6ca1c20a0c7c6ed4273cc1186342bfcc46e076207a4585b3ad7"
 }
