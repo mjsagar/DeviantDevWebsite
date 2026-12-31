@@ -1,9 +1,9 @@
 {
-  "versionCode": 101,
-  "versionName": "0.6.43",
+  "versionCode": 102,
+  "versionName": "0.6.44",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "ff8099c97cba58672505d086afe3784104c2debaa85596f8ca248d790b493837",
-  "notes": "New episode counts are right for a series you've started. Live TV recovers better when a channel drops out, and the picture no longer pauses when live rewind or a recording starts on slower channels. The guide opens on what's on now. Plus many fixes to the highlight, the Back button, pictures and recordings.",
+  "sha256": "8548ba9e08a3bc223cff33f1e021ea6c5e636fdb94f8e2bcd733a506c4dd9d18",
+  "notes": "Continue watching: a film or episode that can't be played now says why and lets you try again, choose another or remove it, instead of doing nothing. Removing the last one keeps the highlight on the page.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "24150e973f0ef6ca1c20a0c7c6ed4273cc1186342bfcc46e076207a4585b3ad7"
+  "sha256FireOs6": "b904316bd64429b09a6f748fe43fd6ff128c45e8e476a43753eecd26e02e425c"
 }
