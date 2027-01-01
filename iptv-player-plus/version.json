@@ -1,9 +1,9 @@
 {
-  "versionCode": 105,
-  "versionName": "0.6.47",
+  "versionCode": 106,
+  "versionName": "0.6.48",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "70345a33d27c9e356e5f36f3693825917eeb1dbd03c12d4e85058eaeaa10e05f",
-  "notes": "Films and series open quicker: streams appear as each addon finds them, and Play no longer waits for the slowest one. A channel opened as Plus starts now always uses your own settings.",
+  "sha256": "416ef640d15597be40c05fa17cbde1d6724b91ccdfb3aadac3b434d312d1c36e",
+  "notes": "Live TV is steadier: a problem on one channel no longer follows you to the next, a channel you stopped stays stopped, and coming back to one that failed tries it again properly.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "a5a57982789eeae7452c1d4b4819df2308e6c4e71e1df1bc999a9d61ac67409f"
+  "sha256FireOs6": "b88427d21e71987cf3783196f15f293d193bd8accf4a55a472532fa83f63e06d"
 }
