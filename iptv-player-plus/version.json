@@ -1,9 +1,9 @@
 {
-  "versionCode": 102,
-  "versionName": "0.6.44",
+  "versionCode": 103,
+  "versionName": "0.6.45",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "8548ba9e08a3bc223cff33f1e021ea6c5e636fdb94f8e2bcd733a506c4dd9d18",
-  "notes": "Continue watching: a film or episode that can't be played now says why and lets you try again, choose another or remove it, instead of doing nothing. Removing the last one keeps the highlight on the page.",
+  "sha256": "0ce0ed003cb3e1530c192ade23cde7f24c98afb22a93215c1c4b4e4e8c75d695",
+  "notes": "Recordings are sturdier: they carry on when the channel drops out, a network or USB drive goes away or fills up, or Plus is closed, and they play straight through any gap. One with part missing is marked Incomplete and says why.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "b904316bd64429b09a6f748fe43fd6ff128c45e8e476a43753eecd26e02e425c"
+  "sha256FireOs6": "7e3329001af2799c3ab5701ac1edcde3f52154d47c7c7e892123d4c95af4f1c6"
 }
