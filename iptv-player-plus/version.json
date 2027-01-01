@@ -1,9 +1,9 @@
 {
-  "versionCode": 104,
-  "versionName": "0.6.46",
+  "versionCode": 105,
+  "versionName": "0.6.47",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "0cccbe4078880a607306ccf7c718c53b9da5f867e2d1add028e6694918405666",
-  "notes": "Pressing Back the moment Home appears now opens the menu. On Recordings, the highlight stays on the page when a recording starts or ends, instead of jumping to the side menu.",
+  "sha256": "70345a33d27c9e356e5f36f3693825917eeb1dbd03c12d4e85058eaeaa10e05f",
+  "notes": "Films and series open quicker: streams appear as each addon finds them, and Play no longer waits for the slowest one. A channel opened as Plus starts now always uses your own settings.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "d8a87a1c4bee042adf4c3a478b0f1e372cd045454b4466458053e30ac7ffeeb3"
+  "sha256FireOs6": "a5a57982789eeae7452c1d4b4819df2308e6c4e71e1df1bc999a9d61ac67409f"
 }
