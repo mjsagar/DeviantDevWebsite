@@ -1,9 +1,9 @@
 {
-  "versionCode": 103,
-  "versionName": "0.6.45",
+  "versionCode": 104,
+  "versionName": "0.6.46",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "0ce0ed003cb3e1530c192ade23cde7f24c98afb22a93215c1c4b4e4e8c75d695",
-  "notes": "Recordings are sturdier: they carry on when the channel drops out, a network or USB drive goes away or fills up, or Plus is closed, and they play straight through any gap. One with part missing is marked Incomplete and says why.",
+  "sha256": "0cccbe4078880a607306ccf7c718c53b9da5f867e2d1add028e6694918405666",
+  "notes": "Pressing Back the moment Home appears now opens the menu. On Recordings, the highlight stays on the page when a recording starts or ends, instead of jumping to the side menu.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "7e3329001af2799c3ab5701ac1edcde3f52154d47c7c7e892123d4c95af4f1c6"
+  "sha256FireOs6": "d8a87a1c4bee042adf4c3a478b0f1e372cd045454b4466458053e30ac7ffeeb3"
 }
