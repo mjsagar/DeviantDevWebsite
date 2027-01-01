@@ -1,9 +1,9 @@
 {
-  "versionCode": 106,
-  "versionName": "0.6.48",
+  "versionCode": 107,
+  "versionName": "0.6.49",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "416ef640d15597be40c05fa17cbde1d6724b91ccdfb3aadac3b434d312d1c36e",
-  "notes": "Live TV is steadier: a problem on one channel no longer follows you to the next, a channel you stopped stays stopped, and coming back to one that failed tries it again properly.",
+  "sha256": "4e51112592e67d49fee77927096518753e5b38ad923c9ef6e0c3933394a27ac8",
+  "notes": "Films and series are steadier: your place is kept when you jump and leave, finished episodes are marked as watched on Trakt, nothing plays behind another app, and Try again really does open the stream again.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "b88427d21e71987cf3783196f15f293d193bd8accf4a55a472532fa83f63e06d"
+  "sha256FireOs6": "2489a906a34015a7499aae967676baef3295d5747fa4487609e141d6db5c8fe8"
 }
