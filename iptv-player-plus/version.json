@@ -1,9 +1,9 @@
 {
-  "versionCode": 108,
-  "versionName": "0.6.50",
+  "versionCode": 109,
+  "versionName": "0.6.51",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "706418b78da05c1e90478bfeb08af122d6be46ba0d2bcf719c14611425027754",
-  "notes": "Addon streams: when Real-Debrid, TorBox or an addon sends a short error clip instead of the film, Plus spots it straight away and tries another copy by itself, from the same place.",
+  "sha256": "efd798885c3a05bd47691edfd646a0d31f5a43e6f634be84c5c28e232dffd5f7",
+  "notes": "Download films from your IPTV provider to your NAS: press Download on a film, then watch it from My stuff, Downloads. Downloads wait while you watch or record. Also safer handling of your provider login.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "3680cd06ca373ddb3909e5ced54fe5272dc98dda7663c2520cc3432aad0ff09e"
+  "sha256FireOs6": "3834c0733f04bc166f70efc334f071fb074f52e430fa683565c1b2dab1d22f56"
 }
