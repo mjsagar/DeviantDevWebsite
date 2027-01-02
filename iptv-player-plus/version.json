@@ -1,9 +1,9 @@
 {
-  "versionCode": 107,
-  "versionName": "0.6.49",
+  "versionCode": 108,
+  "versionName": "0.6.50",
   "apk": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus.apk",
-  "sha256": "4e51112592e67d49fee77927096518753e5b38ad923c9ef6e0c3933394a27ac8",
-  "notes": "Films and series are steadier: your place is kept when you jump and leave, finished episodes are marked as watched on Trakt, nothing plays behind another app, and Try again really does open the stream again.",
+  "sha256": "706418b78da05c1e90478bfeb08af122d6be46ba0d2bcf719c14611425027754",
+  "notes": "Addon streams: when Real-Debrid, TorBox or an addon sends a short error clip instead of the film, Plus spots it straight away and tries another copy by itself, from the same place.",
   "apkFireOs6": "https://deviantdev.co.uk/iptv-player-plus/iptv-player-plus-fireos6.apk",
-  "sha256FireOs6": "2489a906a34015a7499aae967676baef3295d5747fa4487609e141d6db5c8fe8"
+  "sha256FireOs6": "3680cd06ca373ddb3909e5ced54fe5272dc98dda7663c2520cc3432aad0ff09e"
 }
